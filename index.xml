@@ -1,6 +1,42 @@
 <?xml version="1.0" encoding="utf-8"?>
-<index version="1" name="Patch34 Scripts" commit="4b3bfb74ce6e64c0366101579850313bf29df3ac">
+<index version="1" name="Patch34 Scripts" commit="bc5349d460d15c374083a0975e47e98c9146ec42">
   <category name="Effects">
+    <reapack name="Bitreed_Quartet.jsfx" type="effect" desc="Bitreed Quartet — Pocket Garden">
+      <metadata>
+        <description><![CDATA[{\rtf1\ansi\deff0{\fonttbl{\f0 \fswiss Helvetica;}{\f1 \fmodern Courier;}}
+{\colortbl;\red255\green0\blue0;\red0\green0\blue255;}
+\widowctrl\hyphauto
+
+{\pard \ql \f0 \sa180 \li0 \fi0 \outlinelevel0 \b \fs36 Bitreed Quartet\par}
+{\pard \ql \f0 \sa180 \li0 \fi0 Four native JSFX instruments: Synth 1.5.0, Bass 1.5.0, Keys 2.2.0 and Drums 1.5.0. Includes all 22 factory presets, the 11 drum samples, and the registration action. Install the whole package, then run "Bitreed - Connect user presets and register Patch34" in the Action List and restart REAPER. Back up existing manual installations and personal presets before switching to ReaPack. Avoid duplicate copies of the four effects. See the GitHub repository for manuals, a ReaPack-compatible Pocket Garden project, and the standalone installer.\par}
+}
+]]></description>
+        <link rel="website" href="https://github.com/patch-34/bitreed-pocket-garden">GitHub repository</link>
+      </metadata>
+      <version name="1.5.0" author="Aleksei Vorobev / Patch34" time="2026-12-21T18:46:23Z">
+        <changelog><![CDATA[Initial ReaPack release of Bitreed Quartet 1.5.0; Keys 2.2.0. Personal preset menu, Felt velocity tone control, all drum samples and factory banks.]]></changelog>
+        <source type="effect" file="Bitreed.jsfx">https://raw.githubusercontent.com/patch-34/bitreed-pocket-garden/a090f19f20cf17f37d61a053409628d93210d419/Bitreed/Instruments/Bitreed.jsfx</source>
+        <source type="effect" file="Bitreed.jsfx.rpl">https://raw.githubusercontent.com/patch-34/bitreed-pocket-garden/a090f19f20cf17f37d61a053409628d93210d419/Bitreed/Instruments/Bitreed.jsfx.rpl</source>
+        <source type="effect" file="Bitreed_Bass.jsfx">https://raw.githubusercontent.com/patch-34/bitreed-pocket-garden/a090f19f20cf17f37d61a053409628d93210d419/Bitreed/Instruments/Bitreed_Bass.jsfx</source>
+        <source type="effect" file="Bitreed_Bass.jsfx.rpl">https://raw.githubusercontent.com/patch-34/bitreed-pocket-garden/a090f19f20cf17f37d61a053409628d93210d419/Bitreed/Instruments/Bitreed_Bass.jsfx.rpl</source>
+        <source type="effect" file="Bitreed_Drums.jsfx">https://raw.githubusercontent.com/patch-34/bitreed-pocket-garden/a090f19f20cf17f37d61a053409628d93210d419/Bitreed/Instruments/Bitreed_Drums.jsfx</source>
+        <source type="effect" file="Bitreed_Drums.jsfx.rpl">https://raw.githubusercontent.com/patch-34/bitreed-pocket-garden/a090f19f20cf17f37d61a053409628d93210d419/Bitreed/Instruments/Bitreed_Drums.jsfx.rpl</source>
+        <source type="effect" file="Bitreed_Hits/Pad_35_08.wav">https://raw.githubusercontent.com/patch-34/bitreed-pocket-garden/a090f19f20cf17f37d61a053409628d93210d419/Bitreed/Instruments/Bitreed_Hits/Pad_35_08.wav</source>
+        <source type="effect" file="Bitreed_Hits/Pad_36_00.wav">https://raw.githubusercontent.com/patch-34/bitreed-pocket-garden/a090f19f20cf17f37d61a053409628d93210d419/Bitreed/Instruments/Bitreed_Hits/Pad_36_00.wav</source>
+        <source type="effect" file="Bitreed_Hits/Pad_36_01.wav">https://raw.githubusercontent.com/patch-34/bitreed-pocket-garden/a090f19f20cf17f37d61a053409628d93210d419/Bitreed/Instruments/Bitreed_Hits/Pad_36_01.wav</source>
+        <source type="effect" file="Bitreed_Hits/Pad_37_09.wav">https://raw.githubusercontent.com/patch-34/bitreed-pocket-garden/a090f19f20cf17f37d61a053409628d93210d419/Bitreed/Instruments/Bitreed_Hits/Pad_37_09.wav</source>
+        <source type="effect" file="Bitreed_Hits/Pad_38_02.wav">https://raw.githubusercontent.com/patch-34/bitreed-pocket-garden/a090f19f20cf17f37d61a053409628d93210d419/Bitreed/Instruments/Bitreed_Hits/Pad_38_02.wav</source>
+        <source type="effect" file="Bitreed_Hits/Pad_38_03.wav">https://raw.githubusercontent.com/patch-34/bitreed-pocket-garden/a090f19f20cf17f37d61a053409628d93210d419/Bitreed/Instruments/Bitreed_Hits/Pad_38_03.wav</source>
+        <source type="effect" file="Bitreed_Hits/Pad_42_04.wav">https://raw.githubusercontent.com/patch-34/bitreed-pocket-garden/a090f19f20cf17f37d61a053409628d93210d419/Bitreed/Instruments/Bitreed_Hits/Pad_42_04.wav</source>
+        <source type="effect" file="Bitreed_Hits/Pad_42_05.wav">https://raw.githubusercontent.com/patch-34/bitreed-pocket-garden/a090f19f20cf17f37d61a053409628d93210d419/Bitreed/Instruments/Bitreed_Hits/Pad_42_05.wav</source>
+        <source type="effect" file="Bitreed_Hits/Pad_44_06.wav">https://raw.githubusercontent.com/patch-34/bitreed-pocket-garden/a090f19f20cf17f37d61a053409628d93210d419/Bitreed/Instruments/Bitreed_Hits/Pad_44_06.wav</source>
+        <source type="effect" file="Bitreed_Hits/Pad_44_07.wav">https://raw.githubusercontent.com/patch-34/bitreed-pocket-garden/a090f19f20cf17f37d61a053409628d93210d419/Bitreed/Instruments/Bitreed_Hits/Pad_44_07.wav</source>
+        <source type="effect" file="Bitreed_Hits/Pad_46_10.wav">https://raw.githubusercontent.com/patch-34/bitreed-pocket-garden/a090f19f20cf17f37d61a053409628d93210d419/Bitreed/Instruments/Bitreed_Hits/Pad_46_10.wav</source>
+        <source type="effect" file="Bitreed_Keys.jsfx">https://raw.githubusercontent.com/patch-34/bitreed-pocket-garden/a090f19f20cf17f37d61a053409628d93210d419/Bitreed/Instruments/Bitreed_Keys.jsfx</source>
+        <source type="effect" file="Bitreed_Keys.jsfx.rpl">https://raw.githubusercontent.com/patch-34/bitreed-pocket-garden/a090f19f20cf17f37d61a053409628d93210d419/Bitreed/Instruments/Bitreed_Keys.jsfx.rpl</source>
+        <source main="main" type="script" file="Register_Bitreed.lua">https://raw.githubusercontent.com/patch-34/bitreed-pocket-garden/a090f19f20cf17f37d61a053409628d93210d419/Bitreed/Extras/Register_Bitreed.lua</source>
+      </version>
+    </reapack>
     <reapack name="Patch34_Raw_Six.jsfx" type="effect" desc="Raw Six">
       <metadata>
         <description><![CDATA[{\rtf1\ansi\deff0{\fonttbl{\f0 \fswiss Helvetica;}{\f1 \fmodern Courier;}}
