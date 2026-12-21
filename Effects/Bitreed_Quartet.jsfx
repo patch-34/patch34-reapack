@@ -1,0 +1,35 @@
+@description Bitreed Quartet — Pocket Garden
+@version 1.5.0
+@author Aleksei Vorobev / Patch34
+@metapackage true
+@about
+  # Bitreed Quartet
+  Four native JSFX instruments: Synth 1.5.0, Bass 1.5.0, Keys 2.2.0 and Drums 1.5.0.
+  Includes all 22 factory presets, the 11 drum samples, and the registration action.
+  Install the whole package, then run "Bitreed - Connect user presets and register Patch34" in the Action List and restart REAPER.
+  Back up existing manual installations and personal presets before switching to ReaPack. Avoid duplicate copies of the four effects.
+  See the GitHub repository for manuals, a ReaPack-compatible Pocket Garden project, and the standalone installer.
+@changelog
+  Initial ReaPack release of Bitreed Quartet 1.5.0; Keys 2.2.0. Personal preset menu, Felt velocity tone control, all drum samples and factory banks.
+@link GitHub repository https://github.com/patch-34/bitreed-pocket-garden
+@provides
+  [effect] Bitreed.jsfx https://raw.githubusercontent.com/patch-34/bitreed-pocket-garden/a090f19f20cf17f37d61a053409628d93210d419/Bitreed/Instruments/Bitreed.jsfx
+  [effect] Bitreed.jsfx.rpl https://raw.githubusercontent.com/patch-34/bitreed-pocket-garden/a090f19f20cf17f37d61a053409628d93210d419/Bitreed/Instruments/Bitreed.jsfx.rpl
+  [effect] Bitreed_Bass.jsfx https://raw.githubusercontent.com/patch-34/bitreed-pocket-garden/a090f19f20cf17f37d61a053409628d93210d419/Bitreed/Instruments/Bitreed_Bass.jsfx
+  [effect] Bitreed_Bass.jsfx.rpl https://raw.githubusercontent.com/patch-34/bitreed-pocket-garden/a090f19f20cf17f37d61a053409628d93210d419/Bitreed/Instruments/Bitreed_Bass.jsfx.rpl
+  [effect] Bitreed_Drums.jsfx https://raw.githubusercontent.com/patch-34/bitreed-pocket-garden/a090f19f20cf17f37d61a053409628d93210d419/Bitreed/Instruments/Bitreed_Drums.jsfx
+  [effect] Bitreed_Drums.jsfx.rpl https://raw.githubusercontent.com/patch-34/bitreed-pocket-garden/a090f19f20cf17f37d61a053409628d93210d419/Bitreed/Instruments/Bitreed_Drums.jsfx.rpl
+  [effect] Bitreed_Hits/Pad_35_08.wav https://raw.githubusercontent.com/patch-34/bitreed-pocket-garden/a090f19f20cf17f37d61a053409628d93210d419/Bitreed/Instruments/Bitreed_Hits/Pad_35_08.wav
+  [effect] Bitreed_Hits/Pad_36_00.wav https://raw.githubusercontent.com/patch-34/bitreed-pocket-garden/a090f19f20cf17f37d61a053409628d93210d419/Bitreed/Instruments/Bitreed_Hits/Pad_36_00.wav
+  [effect] Bitreed_Hits/Pad_36_01.wav https://raw.githubusercontent.com/patch-34/bitreed-pocket-garden/a090f19f20cf17f37d61a053409628d93210d419/Bitreed/Instruments/Bitreed_Hits/Pad_36_01.wav
+  [effect] Bitreed_Hits/Pad_37_09.wav https://raw.githubusercontent.com/patch-34/bitreed-pocket-garden/a090f19f20cf17f37d61a053409628d93210d419/Bitreed/Instruments/Bitreed_Hits/Pad_37_09.wav
+  [effect] Bitreed_Hits/Pad_38_02.wav https://raw.githubusercontent.com/patch-34/bitreed-pocket-garden/a090f19f20cf17f37d61a053409628d93210d419/Bitreed/Instruments/Bitreed_Hits/Pad_38_02.wav
+  [effect] Bitreed_Hits/Pad_38_03.wav https://raw.githubusercontent.com/patch-34/bitreed-pocket-garden/a090f19f20cf17f37d61a053409628d93210d419/Bitreed/Instruments/Bitreed_Hits/Pad_38_03.wav
+  [effect] Bitreed_Hits/Pad_42_04.wav https://raw.githubusercontent.com/patch-34/bitreed-pocket-garden/a090f19f20cf17f37d61a053409628d93210d419/Bitreed/Instruments/Bitreed_Hits/Pad_42_04.wav
+  [effect] Bitreed_Hits/Pad_42_05.wav https://raw.githubusercontent.com/patch-34/bitreed-pocket-garden/a090f19f20cf17f37d61a053409628d93210d419/Bitreed/Instruments/Bitreed_Hits/Pad_42_05.wav
+  [effect] Bitreed_Hits/Pad_44_06.wav https://raw.githubusercontent.com/patch-34/bitreed-pocket-garden/a090f19f20cf17f37d61a053409628d93210d419/Bitreed/Instruments/Bitreed_Hits/Pad_44_06.wav
+  [effect] Bitreed_Hits/Pad_44_07.wav https://raw.githubusercontent.com/patch-34/bitreed-pocket-garden/a090f19f20cf17f37d61a053409628d93210d419/Bitreed/Instruments/Bitreed_Hits/Pad_44_07.wav
+  [effect] Bitreed_Hits/Pad_46_10.wav https://raw.githubusercontent.com/patch-34/bitreed-pocket-garden/a090f19f20cf17f37d61a053409628d93210d419/Bitreed/Instruments/Bitreed_Hits/Pad_46_10.wav
+  [effect] Bitreed_Keys.jsfx https://raw.githubusercontent.com/patch-34/bitreed-pocket-garden/a090f19f20cf17f37d61a053409628d93210d419/Bitreed/Instruments/Bitreed_Keys.jsfx
+  [effect] Bitreed_Keys.jsfx.rpl https://raw.githubusercontent.com/patch-34/bitreed-pocket-garden/a090f19f20cf17f37d61a053409628d93210d419/Bitreed/Instruments/Bitreed_Keys.jsfx.rpl
+  [script main] Register_Bitreed.lua https://raw.githubusercontent.com/patch-34/bitreed-pocket-garden/a090f19f20cf17f37d61a053409628d93210d419/Bitreed/Extras/Register_Bitreed.lua

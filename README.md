@@ -30,6 +30,8 @@ The `Scripts/` directory includes Delete Nearest Marker to Cursor, Duplicate Sel
 
 The `Effects/` directory includes Raw Six, a six-voice JSFX signal generator. Its package also installs the associated track template.
 
+[Bitreed Quartet — Pocket Garden](https://github.com/patch-34/bitreed-pocket-garden) includes four JSFX instruments (Synth, Bass, Keys, Drums), factory presets, drum samples, and a registration action.
+
 For usage instructions and licensing terms, see each tool's repository.
 
 ## Publishing
