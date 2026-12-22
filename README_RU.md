@@ -32,6 +32,8 @@ Lua-скрипты ReaScript и JSFX для REAPER: редактирование
 
 [Bitreed Quartet — Pocket Garden](https://github.com/patch-34/bitreed-pocket-garden) — четыре инструмента JSFX (Synth, Bass, Keys, Drums), заводские пресеты, сэмплы ударных и скрипт регистрации.
 
+[ZHEST (Battery)](https://github.com/patch-34/zhest) — восьмибитный синтезатор JSFX в консервной банке. В комплекте три крышки и батарейка на три минуты. [Поиграть в браузере](https://zhest.patch-34.chatgpt.site/).
+
 Инструкции по использованию и сведения о лицензии каждого инструмента приведены в его репозитории.
 
 ## Публикация обновлений

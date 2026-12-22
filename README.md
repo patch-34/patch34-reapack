@@ -32,6 +32,8 @@ The `Effects/` directory includes Raw Six, a six-voice JSFX signal generator. It
 
 [Bitreed Quartet — Pocket Garden](https://github.com/patch-34/bitreed-pocket-garden) includes four JSFX instruments (Synth, Bass, Keys, Drums), factory presets, drum samples, and a registration action.
 
+[ZHEST (Battery)](https://github.com/patch-34/zhest) is an 8-bit JSFX synth in a tin can with three interchangeable lids and a battery that lasts three minutes. [Play it in your browser](https://zhest.patch-34.chatgpt.site/?lang=en).
+
 For usage instructions and licensing terms, see each tool's repository.
 
 ## Publishing

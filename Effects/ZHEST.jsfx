@@ -1,0 +1,18 @@
+@description ZHEST (Battery) - 8-bit tin can synth
+@version 1.2.4
+@author Aleksei Vorobev / Patch34
+@metapackage true
+@about
+  # ZHEST (Battery)
+  A MIDI synth in a tin can. One charge lasts three minutes, even in silence. Pitch drifts below 30%. At zero the synth goes quiet. Press the small button to recharge at any time.
+  Hold the red button for a glitch, or record it using CC1. Click the bent corner to edit the sound and change the case.
+  The package includes the JSFX and all three cases. Search for ZHEST in the FX browser. Use the projects from ReaPack_Demos on GitHub with this install.
+@changelog
+  First ReaPack release. Board, Radio and Tape cases, English controls and a battery you cannot disable.
+@link GitHub repository https://github.com/patch-34/zhest
+@link Play in your browser https://zhest.patch-34.chatgpt.site/?lang=en
+@provides
+  [effect] ZHEST/ZHEST.jsfx https://raw.githubusercontent.com/patch-34/zhest/3d17be810dbcf948b576821670ca66942d58f577/ZHEST/ZHEST.jsfx
+  [effect] ZHEST/board.png https://raw.githubusercontent.com/patch-34/zhest/3d17be810dbcf948b576821670ca66942d58f577/ZHEST/board.png
+  [effect] ZHEST/radio.png https://raw.githubusercontent.com/patch-34/zhest/3d17be810dbcf948b576821670ca66942d58f577/ZHEST/radio.png
+  [effect] ZHEST/deck.png https://raw.githubusercontent.com/patch-34/zhest/3d17be810dbcf948b576821670ca66942d58f577/ZHEST/deck.png
