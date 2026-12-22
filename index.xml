@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<index version="1" name="Patch34 Scripts" commit="bc5349d460d15c374083a0975e47e98c9146ec42">
+<index version="1" name="Patch34 Scripts" commit="93713bd360198fb3126f0be6edd4389e76314385">
   <category name="Effects">
     <reapack name="Bitreed_Quartet.jsfx" type="effect" desc="Bitreed Quartet — Pocket Garden">
       <metadata>
@@ -51,6 +51,26 @@
       <version name="1.0.0" author="Aleksei Vorobev / Patch34" time="2026-11-03T15:19:35Z">
         <source>https://github.com/patch-34/patch34-reapack/raw/2fc58d6cafb6a9a3a3ce41c793303ff9dfa943b1/Effects/Patch34_Raw_Six.jsfx</source>
         <source type="tracktpl" file="Patch34_Raw_Six.RTrackTemplate">https://github.com/patch-34/patch34-reapack/raw/2fc58d6cafb6a9a3a3ce41c793303ff9dfa943b1/Effects/Raw_Six_Track_Template.resource</source>
+      </version>
+    </reapack>
+    <reapack name="ZHEST.jsfx" type="effect" desc="ZHEST (Battery) - 8-bit tin can synth">
+      <metadata>
+        <description><![CDATA[{\rtf1\ansi\deff0{\fonttbl{\f0 \fswiss Helvetica;}{\f1 \fmodern Courier;}}
+{\colortbl;\red255\green0\blue0;\red0\green0\blue255;}
+\widowctrl\hyphauto
+
+{\pard \ql \f0 \sa180 \li0 \fi0 \outlinelevel0 \b \fs36 ZHEST (Battery)\par}
+{\pard \ql \f0 \sa180 \li0 \fi0 A MIDI synth in a tin can. One charge lasts three minutes, even in silence. Pitch drifts below 30%. At zero the synth goes quiet. Press the small button to recharge at any time. Hold the red button for a glitch, or record it using CC1. Click the bent corner to edit the sound and change the case. The package includes the JSFX and all three cases. Search for ZHEST in the FX browser. Use the projects from ReaPack_Demos on GitHub with this install.\par}
+}
+]]></description>
+        <link rel="website" href="https://zhest.patch-34.chatgpt.site/?lang=en">Play in your browser</link>
+      </metadata>
+      <version name="1.2.4" author="Aleksei Vorobev / Patch34" time="2026-12-22T23:23:52Z">
+        <changelog><![CDATA[First ReaPack release. Board, Radio and Tape cases, English controls and a battery you cannot disable.]]></changelog>
+        <source type="effect" file="ZHEST/ZHEST.jsfx">https://raw.githubusercontent.com/patch-34/zhest/3d17be810dbcf948b576821670ca66942d58f577/ZHEST/ZHEST.jsfx</source>
+        <source type="effect" file="ZHEST/board.png">https://raw.githubusercontent.com/patch-34/zhest/3d17be810dbcf948b576821670ca66942d58f577/ZHEST/board.png</source>
+        <source type="effect" file="ZHEST/radio.png">https://raw.githubusercontent.com/patch-34/zhest/3d17be810dbcf948b576821670ca66942d58f577/ZHEST/radio.png</source>
+        <source type="effect" file="ZHEST/deck.png">https://raw.githubusercontent.com/patch-34/zhest/3d17be810dbcf948b576821670ca66942d58f577/ZHEST/deck.png</source>
       </version>
     </reapack>
   </category>
