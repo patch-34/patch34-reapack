@@ -1,0 +1,63 @@
+ZHEST (Battery) 1.2.4   /   Patch34
+An 8-bit JSFX synth for REAPER. Batteries included. Briefly.
+
+INSTALL
+
+In REAPER, open Options > Show REAPER resource path in explorer/finder.
+Copy the entire ZHEST folder into Effects. If you already use ZHEST,
+replace the contents of Effects/ZHEST. Keep the JSFX and the three
+PNG files together. Restart REAPER and search for ZHEST in the FX browser.
+
+Play via MIDI or try the included projects. Sprat.RPP has five instances,
+each with its own battery. Low_Battery.RPP opens with just 9% left.
+Press Play and see how long you can keep it alive.
+
+UNDER THE LID
+
+Click the bent corner at the bottom right. Click the case name next to
+CASE to cycle through BOARD, RADIO and TAPE. Click CLOSE to get back.
+The case is saved with the project. Changing it never changes the sound
+or the remaining charge. Click a mode to cycle its options. Drag values
+or adjust them with the mouse wheel. Hold Shift for finer adjustments.
+
+ON THE LID
+
+The big knob controls volume. The small one controls release. Drag up
+or down. Hold the red button to make the synth glitch. To record the
+glitch, use the modulation wheel (CC1) or automate Manual glitch.
+
+BOARD
+Top button = waveform. Bottom left = arpeggio. Bottom right = bit depth.
+The yellow button below the light restores power. The light blinks when
+power runs low. Click the metal between the knobs and the red button to
+play a test note.
+
+RADIO
+The pale buttons from top to bottom control waveform, arpeggio and bit
+depth. The black button beside the meter restores power. Red marks the
+last 30%. Click below the meter near the bottom edge for a test note.
+
+TAPE
+The three keys from left to right control waveform, arpeggio and bit
+depth. The meter above them shows the charge. The small black button
+below the red one restores power. Click the speaker grille for a test note.
+
+Waveform cycles through pulse, triangle, noise and saw. Use the mouse
+wheel on the waveform button to adjust pulse width. Arpeggio cycles
+through minor, major, fifth with octave and off. Bit depth cycles through
+8, 4, 2 and off.
+
+BATTERY
+
+One charge lasts three minutes, even in silence, with the transport
+stopped or the panel closed. Pitch drifts below 30%. At zero the synth
+falls silent and the recharge button flashes.
+
+Press the recharge button at any time to restore 100%. A held note
+returns to pitch in 65 ms if the synth is still alive. At zero, recharge
+and play a new note. Recharging preserves settings and manual glitch.
+
+The battery cannot be disabled. Its charge is saved with the project.
+It stays put while the project is closed. Offline renders consume charge
+according to audio duration. To capture a live recharge, record the
+track output in real time.

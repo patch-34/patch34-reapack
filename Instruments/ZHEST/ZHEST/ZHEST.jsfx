@@ -1,0 +1,582 @@
+desc:ZHEST (Battery)
+// 1.2.4. The cell is always in circuit, including while the editor is closed.
+// Reworked from Retro Chiptune Synth.
+// Tap the blank audition area on the lid for a test note. Hold the red button or move CC1 for battery sag.
+tags:instrument synth chiptune
+in_pin:none
+out_pin:Left
+out_pin:Right
+filename:0,board.png
+filename:1,radio.png
+filename:2,deck.png
+
+slider1:0<0,3,1{Pulse,Triangle,Noise,Saw}>-Waveform
+slider2:1<0,3,1{12.5%,25%,50%,75%}>-Pulse duty
+slider3:1<0,1,1{Mono,Poly}>-Voices
+slider4:2<0,500,1>-Attack (ms)
+slider5:145<0,2000,1>-Decay (ms)
+slider6:0.44<0,1,0.01>-Sustain
+slider7:160<0,3000,1>-Release (ms)
+slider8:0<0,1,1{Off,On}>-Arpeggio
+slider9:54<20,200,1>-Arp step (ms)
+slider10:1<0,2,1{Major,Minor,Fifth}>-Arp type
+slider11:0<0,100,1>-Vibrato (cents)
+slider12:5<0,20,0.1>-Vibrato rate (Hz)
+slider13:-8<-48,0,0.5>-Output (dB)
+slider14:0<0,1,1{Off,On}>-Bitcrush
+slider15:4<2,16,1>-Bits
+slider16:0<0,100,1>-Manual glitch (%)
+
+slider17:0<0,2,1{Board,Radio,Tape}>-Case
+
+@init
+N=16;
+active=0; key=16; vel=32; gate=48; stage=64; phase=80; level=96;
+seed=112; arp=128; serial=144; slope=160; pitch=176; last=192;
+down=256; strength=2400; bends=4600; events=5000;
+memset(0,0,events);
+seq=0; pv=slider3; pad=0; cookie=0; testleft=0; audition=0;
+// The battery lives in the audio engine. Neither the editor nor MIDI
+// controls the clock. Persist the charge, not an absolute date or time.
+ext_noinit=1;
+capacity=180;
+!cell_ready ? (remaining=capacity; cell_ready=1;);
+deadline=time_precise()+remaining;
+prev_rate=0; exhausted=remaining<=0; power_gain=1;
+boot_ticket=boot_request;
+function rates() (
+prev_rate=srate;
+blocker=exp(-2*$pi*17/srate);
+smooth=1-exp(-1/(0.004*srate));
+fade=exp(-1/(0.001*srate));
+sagup=1-exp(-1/(0.34*srate)); sagdown=1-exp(-1/(0.065*srate));
+);
+function killvoices() (
+  memset(0,0,events);
+  seq=0; testleft=0; audition=tryit;
+  spill=dc=prev=raw=meter=mix=held=holdphase=outgain=wheel=sag=0;
+  pad=timeout=0;
+);
+function poweroff() (
+  remaining=0; ticks=0; exhausted=1; detuning=0; power_gain=1; killvoices();
+);
+function reboot() (
+  // While powered, keep phase, envelopes, note stack and CC1 intact.
+  // Recover only the automatic detuning, over a short interval.
+  exhausted ? killvoices();
+  return_pitch=detuning;
+  recover_left=floor(0.065*srate);
+  recover_total=max(1,recover_left);
+  cutoff_recover=power_gain;
+  cutoff_steps=max(1,floor(0.012*srate));
+  remaining=capacity; ticks=floor(capacity*srate+0.5);
+  deadline=time_precise()+capacity; exhausted=0;
+);
+tail_size=-1;
+function blep(x,d) local(u) (
+  x<d ? (u=x/d; u+u-u*u-1) :
+  x>1-d ? (u=(x-1)/d; u*u+u+u+1) : 0;
+);
+function silence(i) (
+  spill+=last[i]; last[i]=0; active[i]=gate[i]=level[i]=0;
+);
+function startvoice(k,v) local(i,j,best,score) (
+  i=0;
+  slider3>=0.5 ? (
+    j=0; best=1000000000000000;
+    loop(N,
+      score=!active[j] ? -1 : (gate[j] ? 1000000000000+serial[j] : level[j]);
+      score<best ? (best=score;i=j;);
+      j+=1;
+    );
+  );
+  silence(i);
+  key[i]=k; pitch[i]=440*2^(((k==2048 ? 62 : (k&127))-69)/12)/srate;
+  active[i]=gate[i]=stage[i]=1; serial[i]=seq;
+  vel[i]=v; phase[i]=arp[i]=0; seed[i]=0x51D7;
+);
+function releasevoice(i) (
+  gate[i]=0; stage[i]=4; slope[i]=level[i]/max(1,slider7*0.001*srate);
+);
+function resumeheld() local(j,newest,which) (
+  j=0; newest=0; which=-1;
+  loop(2049,down[j]>newest ? (newest=down[j];which=j;);j+=1;);
+  which>=0 ? startvoice(which,strength[which]);
+);
+function noteon(k,v) (
+  seq+=1; down[k]=seq; strength[k]=v;
+  startvoice(k,v);
+);
+function noteoff(k) local(i,back) (
+  down[k]=0; i=0; back=0;
+  loop(N,
+    active[i] && gate[i] && key[i]==k ? (releasevoice(i);back=1;);
+    i+=1;
+  );
+  back && slider3<0.5 ? resumeheld();
+);
+function dispatch(m,a,b) local(ch,st,k,i) (
+  ch=m&15; st=m&240; k=ch*128+a;
+  st==144 && b>0 ? noteon(k,b/127) :
+  st==128 || st==144 ? noteoff(k) :
+  st==224 ? bends[ch]=(a+128*b-8192)/4096 :
+  st==176 ? (
+    a==1 ? wheel=b/127 :
+    a==121 ? (wheel=bends[ch]=0;) :
+    (a==120 || a==123) ? (
+      memset(down+ch*128,0,128); i=0;
+      loop(N,
+        active[i] && (key[i]>>7)==ch ? (
+          a==120 ? silence(i) : gate[i] ? releasevoice(i);
+        );i+=1;
+      );
+    );
+  );
+);
+function tune() (
+  ainc=1/max(1,slider4*0.001*srate);
+  dinc=(1-slider6)/max(1,slider5*0.001*srate);
+  astep=1/max(1,slider9*0.001*srate);
+  width=slider2==0 ? 0.125 : slider2==1 ? 0.25 : slider2==2 ? 0.5 : 0.75;
+  gain=0.58*10^(slider13/20);
+  steps=2^slider15-1;
+);
+@serialize
+// Older projects have no extra data.
+file_avail(0)<0 ? (
+  saved_secs=remaining;
+  file_var(0,saved_secs);
+) : file_avail(0)>0 ? (
+  file_var(0,saved_secs);
+  remaining=max(0,min(180,saved_secs));
+  cell_ready=1; exhausted=remaining<=0; prev_rate=0;
+  deadline=time_precise()+remaining;
+  killvoices(); recover_left=cutoff_steps=detuning=0; power_gain=1;
+);
+@slider
+tune();
+
+@block
+prev_rate!=srate ? (
+  rates(); ticks=floor(remaining*srate+0.5);
+);
+tune();
+boot_ticket!=boot_request ? (
+  boot_ticket=boot_request;
+  reboot();
+);
+// The sample clock keeps offline renders deterministic. A wall deadline
+// also accounts for the host pausing audio callbacks while idle.
+!exhausted ? (
+  left_wall=deadline-time_precise();
+  left_wall < remaining-0.15 ? ticks=min(ticks,max(0,floor(left_wall*srate+0.5)));
+  ticks<=0 ? poweroff();
+);
+remaining=ticks/srate;
+
+pv!=slider3 ? (
+  j=0; loop(N,silence(j);j+=1;);
+  memset(down,0,2049); pv=slider3;
+);
+readpos=writepos=events; clock=0; overflow=0;
+while(midirecv(ofs,m,a,b)) (
+  !exhausted ? (writepos<events+65536 ? (
+    writepos[0]=ofs; writepos[1]=m; writepos[2]=a; writepos[3]=b;
+    writepos+=4;
+  ) : overflow=1;);
+);
+overflow ? (
+  writepos=events; memset(down,0,2049);
+  j=0;loop(N,silence(j);j+=1;);
+);
+// A UI heartbeat releases the momentary control if the window closes.
+heartbeat!=cookie ? (cookie=heartbeat; pad=pressed; timeout=srate*0.2;);
+timeout-=samplesblock; timeout<=0 ? pad=0;
+!exhausted && tryit!=audition ? (
+  audition=tryit; noteon(2048,0.79);
+  testleft=floor(0.8*srate);
+);
+@sample
+exhausted ? (
+  spl0=spl1=0;
+) : (
+while(readpos<writepos && readpos[0]<=clock) (
+  dispatch(readpos[1],readpos[2],readpos[3]); readpos+=4;
+);
+clock+=1;
+testleft>0 ? (testleft-=1;testleft==0 ? noteoff(2048););
+target=max(slider16*0.01,pad);
+target=max(target,wheel);
+sag+=(target-sag)*(target>sag ? sagup : sagdown);
+lfo+=slider12/srate; lfo-=floor(lfo);
+flutter+=1/srate; flutter>=10 ? flutter-=10;
+off=slider11*0.01*sin(2*$pi*lfo);
+sag>0.0001 ? off+=sag*(-12+0.34*sin(2*$pi*flutter*5.7)+0.09*sin(2*$pi*flutter*17.1));
+// Below 30%, slow independent oscillations first detune the note,
+// then uneven flutter and a progressive fall in pitch take over.
+ticks < 0.3*capacity*srate ? (
+  weak=1-ticks/(0.3*capacity*srate);
+  age=capacity-ticks/srate;
+  wow=0.47*sin(3.39*age+0.8*sin(2.3*age))+0.30*sin(6.27*age)+0.12*sin(26.51*age);
+  detuning=weak*(0.38+1.55*weak)*wow-1.8*weak^4;
+  weak>0.93 ? detuning-=6*((weak-0.93)/0.07)^3;
+) : recover_left>0 ? (
+  recover_left-=1;
+  detuning=return_pitch*0.5*(1-cos($pi*recover_left/recover_total));
+) : detuning=0;
+ratio=2^((off+detuning)/12);
+mix=spill; spill*=fade; i=0; meter=0;
+loop(N,
+  active[i] ? (
+    stg=stage[i]; env=level[i];
+    stg==1 ? (
+      env+=ainc;
+      env>=1 ? (env=1; stage[i]=2;);
+    ) : stg==2 ? (
+      env-=dinc;
+      env<=slider6 || dinc==0 ? (env=slider6; stage[i]=3;);
+    ) : stg==3 ? env=slider6 : (
+      env-=slope[i]; env<=0 ? (env=0;active[i]=0;);
+    );
+    level[i]=env; meter=max(meter,env*vel[i]);
+    t=bends[key[i]>>7];
+    slider8>=0.5 ? (
+      idx=floor(arp[i]);
+      idx==1 ? t+=slider10==0 ? 4 : slider10==1 ? 3 : 7;
+      idx==2 ? t+=slider10==2 ? 12 : 7;
+      arp[i]+=astep; arp[i]>=3 ? arp[i]-=3;
+    );
+    dt=min(0.45,pitch[i]*ratio*(t==0 ? 1 : 2^(t/12)));
+    ph=phase[i];
+    slider1==0 ? (
+      ph2=ph-width; ph2<0 ? ph2+=1;
+      // Center the pulse even for narrow duty cycles.
+      val=((ph<width ? 2 : 0)-2*width+blep(ph,dt)-blep(ph2,dt))*0.68;
+    ) : slider1==1 ? (
+      val=1-4*abs(ph-0.5);
+    ) : slider1==2 ? (
+      // Clock a 15-bit shift register on wrap, before normalizing phase.
+      dt=min(0.98,dt*16);
+      ph+dt>=1 ? (
+        reg=seed[i]; bit=(reg~(reg>>1))&1;
+        seed[i]=(reg>>1)|(bit<<14);
+      );
+      val=(seed[i]&1) ? 0.55 : -0.55;
+    ) : val=ph*2-1-blep(ph,dt);
+    ph+=dt; phase[i]=ph>=1 ? ph-1 : ph;
+    slider14>=0.5 ? val=floor((val+1)*steps*0.5+0.5)*2/steps-1;
+    last[i]=val*env*vel[i]; mix+=last[i];
+  ); i+=1;
+);
+holdphase+=min(1,48000*2^(-4.6*sag)/srate);
+holdphase>=1 ? (holdphase-=1;held=mix;);
+mix+=(held-mix)*sag;
+outgain+=(gain-outgain)*smooth;
+raw=mix*outgain;
+dc=raw-prev+blocker*dc; prev=raw;
+peak=abs(dc);
+spl0=spl1=peak<0.78 ? dc : sign(dc)*(0.78+0.20*(1-1/(1+5*(peak-0.78))));
+
+ticks-=1;
+power_gain=min(1,ticks/(0.012*srate));
+cutoff_steps>0 ? (
+  cutoff_steps-=1;
+  power_gain*=1-(1-cutoff_recover)*cutoff_steps/max(1,floor(0.012*srate));
+);
+spl0*=power_gain; spl1=spl0;
+ticks<=0 ? poweroff();
+);
+
+@gfx 680 340
+// Panel artwork is cached at the current window size. Everything above it
+// is drawn in logical coordinates, including the knobs and charge meter.
+function paint(c,alpha) (
+  gfx_set(((c>>16)&255)/255,((c>>8)&255)/255,(c&255)/255,alpha);
+);
+function box(x,y,w,h) (
+  gfx_rect(floor(ox+x*z),floor(oy+y*z),ceil(w*z),ceil(h*z));
+);
+function disc(x,y,r) (
+  gfx_circle(ox+x*z,oy+y*z,r*z,1,1);
+);
+function line(x1,y1,x2,y2) (
+  gfx_line(ox+x1*z,oy+y1*z,ox+x2*z,oy+y2*z,1);
+);
+function label(txt,x,y,font,c) local(tw,th) (
+  gfx_setfont(font); gfx_measurestr(txt,tw,th);
+  gfx_x=floor(ox+x*z-tw*0.5); gfx_y=floor(oy+y*z-th*0.5);
+  paint(c,1); gfx_drawstr(txt);
+);
+function tape(txt,x,y,w) (
+  paint(0x2c271a,0.43);box(x-w/2+1,y-9,w,22);
+  paint(0x1f211f,0.98);box(x-w/2,y-11,w,22);
+  paint(0x77756b,0.8);box(x-w/2,y-11,w,1);
+  label(txt,x,y+1,1,0x090b09);label(txt,x,y,1,0xf6efd6);
+);
+function wave(x,y,w) local(j,u,v) (
+  paint(0x342e21,1);j=-1;
+  loop(3,
+    w==0 ? (
+      line(x-14,y+7+j,x-8,y+7+j);line(x-8+j,y+7,x-8+j,y-7);
+      line(x-8,y-7+j,x+5,y-7+j);line(x+5+j,y-7,x+5+j,y+7);line(x+5,y+7+j,x+14,y+7+j);
+    ) : w==1 ? (
+      line(x-15,y+7+j,x,y-8+j);line(x,y-8+j,x+15,y+7+j);
+    ) : w==2 ? (
+      u=-14;loop(8,v=sin(u*55)*8;line(x+u,y+v+j,x+u+3.5,y+sin((u+3.5)*55)*8+j);u+=3.5;);
+    ) : (
+      line(x-13,y+7+j,x+9,y-8+j);line(x+9+j,y-8,x+9+j,y+7);
+    );
+    j+=1;
+  );
+);
+// Symbols only. No words or abbreviations on the lid.
+function arpsign(x,y) local(i,h) (
+  paint(0x372c1f,1);
+  i=0;
+  loop(3,
+    h=!slider8 ? 0 : i==0 ? 7 : i==2 ? -7 : slider10==1 ? 3 : slider10==0 ? -2 : -7;
+    disc(x+(i-1)*10,y+h,2.8);
+    slider8 && slider10==2 && i==1 ? disc(x,y+7,2.8);
+    i+=1;
+  );
+);
+function crushsign(x,y) local(i,a,b,st) (
+  paint(0x372c1f,1);
+  st=!slider14 ? 0 : slider15>4 ? 3 : slider15>2 ? 6 : 12;
+  i=0;
+  loop(29,
+    a=-7*sin(i*$pi/14);
+    st ? a=floor(a/st+0.5)*st;
+    st==12 ? a=i<14 ? -6 : 6;
+    i>0 ? box(x-15+i,y+min(a,b)-1,2,abs(a-b)+2);
+    b=a;i+=1;
+  );
+);
+function cell(x,y) local(i,u,v,c,amount,low,xx) (
+  // An old recessed, smoked-glass battery indicator.
+  amount=max(0,min(1,remaining/capacity));low=amount<0.30;
+  paint(0xf1e8b8,0.8);box(x-3,y-15,181,34);
+  paint(0x493f2f,1);box(x-3,y-17,181,34);
+  paint(0x968f78,1);box(x-2,y-16,179,32);
+  paint(0x161913,1);box(x,y-14,175,28);
+  paint(0x46463b,1);box(x+163,y-5,5,10);
+  paint(0x858374,1);box(x+6,y-10,157,20);
+  paint(0x0d110e,1);box(x+7,y-9,155,18);
+  i=0;loop(10,
+    xx=x+10+i*15;
+    paint(0x2b3026,1);box(xx,y-6,13,12);
+    u=max(0,min(1,amount*10-i));
+    u>0 ? (
+      c=low ? 0xff4321 : amount<0.5 ? 0xf4ae34 : 0xcbe968;
+      v=max(1,floor(13*u+0.5));
+      paint(c,0.12);box(xx-2,y-8,v+4,16);
+      paint(c,0.92);box(xx,y-6,v,12);
+      paint(0xfff7d1,0.35);box(xx,y-5,v,2);
+    );
+    i+=1;
+  );
+  paint(0xf8f2db,0.075);box(x+2,y-13,171,11);
+  paint(0xebe5ce,0.22);box(x+1,y+13,173,1);
+);
+function inside(x,y,w,h) (
+  mx>=x && mx<x+w && my>=y && my<y+h;
+);
+function hit(x,y,r) (
+  sqr(mx-x)+sqr(my-y)<r*r;
+);
+function change(p,v) local(mask) (
+  slider(p)!=v ? (
+    slider(p)=v;mask=1<<(p-1);sliderchange(mask);slider_automate(mask);
+  );
+);
+function field(p,x,y,title,lo,hi,step,unit,choices) local(u,v,h,tx) (
+  v=slider(p);h=inside(x,y,280,27);u=(v-lo)/(hi-lo);
+  h ? hot=10+p;
+  h && click ? (
+    choices ? change(p,v>=hi ? lo : v+1) : (drag=10+p;startx=mx;starty=my;orig=v;);
+  );
+  drag==10+p && left ? (
+    tx=orig+(mx-startx+starty-my)*(hi-lo)/(mouse_cap&8 ? 1400 : 220);
+    change(p,min(hi,max(lo,floor(tx/step+0.5)*step)));
+  );
+  h && mouse_wheel!=0 ? change(p,min(hi,max(lo,v+sign(mouse_wheel)*step)));
+  paint(0x352c1a,h || drag==10+p ? 0.14 : 0.035);box(x,y,280,25);
+  !choices ? (paint(0xad3621,0.75);box(x,y+24,280*u,2););
+  label(title,x+77,y+12,1,0x302b23);
+  choices ? (
+    p==1 ? strcpy(#value,v==0 ? "PULSE" : v==1 ? "TRIANGLE" : v==2 ? "NOISE" : "SAW") :
+    p==2 ? strcpy(#value,v==0 ? "12.5%" : v==1 ? "25%" : v==2 ? "50%" : "75%") :
+    p==3 ? strcpy(#value,v ? "POLY" : "MONO") :
+    p==10 ? strcpy(#value,v==0 ? "MAJOR" : v==1 ? "MINOR" : "FIFTH") :
+    strcpy(#value,v ? "ON" : "OFF");
+  ) : sprintf(#value,step==1 ? "%d%s" : step==0.01 ? "%.2f%s" : "%.1f%s",v,unit);
+  label(#value,x+220,y+12,1,0x872719);
+);
+// Panel coordinates use a 680 x 340 grid. Mouse areas follow the actual switch outlines.
+// 1 wave, 2 arp, 3 bits, 4 release, 5 gain, 6 glitch, 7 audition,
+// 8 underside, 9 restart. Case selection is inside the lid only.
+function locate(p) (
+  p==0 ? (
+    inside(144,131,53,56) ? 1 : inside(91,228,54,55) ? 2 :
+    inside(197,228,54,55) ? 3 : hit(588,103,42) ? 4 : hit(464,97,59) ? 5 :
+    hit(544,258,39) ? 6 : inside(405,162,222,49) ? 7 :
+    hit(347,273,22) ? 9 :
+    (mx>601 && my>265 && mx+my>925) ? 8 : 0;
+  ) : p==1 ? (
+    hit(604,76,34) ? 1 : hit(604,163,34) ? 2 : hit(604,250,34) ? 3 :
+    hit(185,239,44) ? 4 : hit(113,112,88) ? 5 :
+    hit(482,250,41) ? 6 : inside(242,240,188,46) ? 7 :
+    hit(501,101,22) ? 9 :
+    (mx>584 && my>277 && mx+my>901) ? 8 : 0;
+  ) : (
+    inside(59,168,61,104) ? 1 : inside(120,168,57,104) ? 2 :
+    inside(177,168,60,104) ? 3 : hit(448,82,31) ? 4 : hit(528,221,61) ? 5 :
+    hit(328,148,51) ? 6 : inside(517,25,111,73) ? 7 :
+    hit(362,259,22) ? 9 :
+    (mx>578 && my>246 && mx+my>884) ? 8 : 0;
+  );
+);
+function notch(x,y,r,v) local(a,u,j,len) (
+  a=(v-0.5)*1.5*$pi;
+  len=r*0.36;
+  j=0;
+  loop(ceil(len*2),
+    u=r*0.91-j*0.5;
+    paint(0xe8ddbb,0.86);disc(x+u*sin(a),y-u*cos(a),max(0.95,r*0.029));
+    j+=1;
+  );
+);
+function lamp(x,y,r,c,v) local(k) (
+  k=5;loop(5,paint(c,0.067*v);disc(x,y,r*(1+0.24*k)); k-=1;);
+  paint(c,0.76*v);disc(x,y,r);
+  paint(0xffe2aa,0.78*v);disc(x-r*0.16,y-r*0.25,0.42*r);
+);
+function facebutton(id,x,y,r,w,h) local(k) (
+  (drag==id || (id==6 && sag>0.16)) ? (
+    paint(0x1e1208,0.27);
+    r>0 ? disc(x,y,r) : box(x-w*0.5,y-h*0.5,w,h);
+  );
+  // Temporary symbols show the switch state only while pointing at it.
+  id<=3 && (hot==id || drag==id) ? (
+    id==1 ? wave(x,y,slider1) : id==2 ? arpsign(x,y) : crushsign(x,y);
+  );
+  id==9 && exhausted ? lamp(x,y,6,0xff4a14,0.6+0.4*sin(7*time_precise()));
+);
+function hardware(p) local(q,t,v,k,u,c,x1,y1,x2,y2,blink) (
+  q=max(0,min(1,remaining/capacity));
+  t=sqrt(slider7/3000);v=(slider13+48)/48;
+  blink=0.60+0.40*sin(time_precise()*7);
+  p==0 ? (
+    facebutton(1,171,160,0,41,42);facebutton(2,118,255,0,42,42);facebutton(3,224,255,0,42,42);
+    notch(594,102,31,t);notch(469,95,50,v);
+    facebutton(6,544,258,33,0,0);facebutton(9,347,273,10,0,0);
+    !exhausted ? lamp(345.5,209.5,9,0xff270d,q<0.3 ? blink : 0.2+0.76*q);
+  ) : p==1 ? (
+    facebutton(1,604,76,24,0,0);facebutton(2,604,163,24,0,0);facebutton(3,604,250,24,0,0);
+    notch(184,238,34,t);notch(110,110,64,v);
+    facebutton(6,483,250,34,0,0);facebutton(9,501,100,11,0,0);
+    // Needle pivot is behind the bottom of the window. The red sector
+    // spans 30% of the charge, not 30% of the angle on this salvaged scale.
+    u=q<0.30 ? -0.52+0.225*q/0.30 : -0.295+0.794*(q-0.30)/0.70;
+    x1=350+tan(u)*92; y1=134;
+    x2=350+sin(u)*149;y2=226-cos(u)*149;
+    paint(0x533518,0.32);line(x1+1,y1,x2+1,y2+1);
+    paint(0x321506,0.99);line(x1,y1,x2,y2);line(x1-0.6,y1,x2-0.6,y2);
+  ) : (
+    facebutton(1,90,218,0,55,96);facebutton(2,148,218,0,52,96);facebutton(3,207,218,0,54,96);
+    notch(449,78,20,t);notch(530,221,47,v);
+    facebutton(6,328,148,41,0,0);facebutton(9,362,259,12,0,0);
+    c=q<0.30 ? 0xff4721 : q<0.5 ? 0xffb351 : 0xc7df72;
+    k=0;loop(10,
+      u=max(0,min(1,q*10-k));x1=83+14.5*k;
+      paint(0xb1d67c,0.055);box(x1,72,11,15);
+      u>0 ? (
+        paint(c,0.12);box(x1-1,71,13*u,17);
+        paint(c,0.78);box(x1,72,11*u,15);
+        paint(0xfff1bc,0.18);box(x1,72,11*u,2);
+      );k+=1;
+    );
+  );
+);
+
+
+z=max(0.1,min(gfx_w/680,gfx_h/340));
+panel=max(0,min(2,floor(slider17+0.5)));
+picture=panel;
+
+ox=floor((gfx_w-680*z)/2); oy=floor((gfx_h-340*z)/2);
+gfx_clear=0x141615;
+z!=oldz || cached!=1 || panel!=lastcase ? (
+  lastcase=panel;
+  oldz=z;cached=1;
+  gfx_setfont(1,"Arial",max(9,floor(14*z)),'b');
+  gfx_setfont(2,"Arial",max(10,floor(21*z)),'b');
+  gfx_setfont(3,"Arial",max(9,floor(13*z)),'b');
+  gfx_getimgdim(picture,bw,bh);
+  gfx_setimgdim(5,-1,-1);gfx_setimgdim(5,floor(680*z),floor(340*z));gfx_dest=5;
+  gfx_a=1;gfx_x=gfx_y=0;
+  bw>0 ? gfx_blit(picture,1,0,0,0,bw,bh,0,0,floor(680*z),floor(340*z)) :
+  (paint(0xa3b591,1);gfx_rect(0,0,680*z,340*z);label("ZHEST   /   Missing panel PNG",320,64,2,0x962617););
+  gfx_dest=-1;
+);
+gfx_x=ox;gfx_y=oy;gfx_a=1;gfx_blit(5,1,0);
+mx=(mouse_x-ox)/z;my=(mouse_y-oy)/z;left=mouse_cap&1;click=left && !wasleft;
+!left ? drag=0;
+hot=0;pressed=0;heartbeat+=1;
+!opened ? (
+  hot=locate(panel);
+  click ? (
+    drag=hot;starty=my;
+    hot==1 ? change(1,(slider1+1)%4) :
+    hot==2 ? (
+      !slider8 ? (change(10,1);change(8,1);) :
+      slider10==1 ? change(10,0) : slider10==0 ? change(10,2) : change(8,0);
+    ) : hot==3 ? (
+      !slider14 ? (change(15,8);change(14,1);) :
+      slider15>4 ? change(15,4) : slider15>2 ? change(15,2) : change(14,0);
+    ) : hot==4 ? orig=sqrt(slider7/3000) :
+    hot==5 ? orig=(slider13+48)/48 :
+    hot==7 ? (!exhausted ? tryit+=1;) :
+    hot==9 ? boot_request+=1 :
+    hot==8 ? (opened=1;drag=0;);
+  );
+  pressed=drag==6 && left;
+  (drag==4 || drag==5) ? (
+    turn=max(0,min(1,orig+(starty-my)/(mouse_cap&8 ? 850 : 155)));
+    drag==4 ? change(7,floor(sqr(turn)*3000+0.5)) : change(13,floor(turn*96+0.5)/2-48);
+  );
+  mouse_wheel!=0 ? (
+    hot==4 ? change(7,min(3000,max(0,slider7+sign(mouse_wheel)*10))) :
+    hot==5 ? change(13,min(0,max(-48,slider13+sign(mouse_wheel)*0.5))) :
+    hot==1 ? (change(1,0);change(2,(slider2+4+sign(mouse_wheel))%4););
+  );
+  hardware(panel);
+) : (
+  paint(0x20190e,0.45);box(39,33,610,284);
+  paint(0xede1be,0.97);box(35,28,610,284);
+  strcpy(#case,panel==0 ? "BOARD" : panel==1 ? "RADIO" : "TAPE");
+  label("CASE",94,51,1,0x382f25);
+  tape(#case,216,51,138);
+  click && inside(145,37,142,28) ? change(17,(panel+1)%3);
+  cell(319,50);
+  hot=inside(511,35,117,31) ? 8 : 0;
+  tape("CLOSE",568,51,102);
+  click && hot==8 ? opened=0;
+  field(1,52,74,"WAVEFORM",0,3,1,"",1);
+  field(2,52,103,"WIDTH",0,3,1,"",1);
+  field(3,52,132,"VOICES",0,1,1,"",1);
+  field(4,52,161,"ATTACK",0,500,1," ms",0);
+  field(5,52,190,"DECAY",0,2000,1," ms",0);
+  field(6,52,219,"SUSTAIN",0,1,0.01,"",0);
+  field(7,52,248,"RELEASE",0,3000,1," ms",0);
+  field(13,52,277,"OUTPUT",-48,0,0.5," dB",0);
+  field(8,348,74,"ARPEGGIO",0,1,1,"",1);
+  field(10,348,103,"CHORD",0,2,1,"",1);
+  field(9,348,132,"STEP",20,200,1," ms",0);
+  field(11,348,161,"VIBRATO",0,100,1," cents",0);
+  field(12,348,190,"RATE",0,20,0.1," Hz",0);
+  field(14,348,219,"BITCRUSH",0,1,1,"",1);
+  field(15,348,248,"BITS",2,16,1,"",0);
+  field(16,348,277,"MANUAL GLITCH",0,100,1,"%",0);
+);
+mouse_wheel=0;wasleft=left;
