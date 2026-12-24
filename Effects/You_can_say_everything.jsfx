@@ -7,7 +7,8 @@
   The voice recorder that listens to you. A man behind a plant occasionally agrees while you record.
   Put this JSFX last in the normal microphone track FX chain. Use headphones, Record: input and Monitor Input.
   Input FX, post-FX output recording and loopback may print the replies. The effect follows project recording even if another track is armed.
-  The optional Patch34_Register_JSFX.lua action groups recognized JSFX under Developers > Patch34 after a restart.
+  The plug-in works without scripts. Search for Patch34 in the FX browser.
+  Optionally, run Patch34_Register_JSFX.lua and restart REAPER if you want a Developers > Patch34 folder.
 @changelog
   First ReaPack release. One track FX, six responses, final artwork and optional developer registration.
 @link GitHub repository https://github.com/patch-34/you-can-say-everything

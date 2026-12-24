@@ -34,7 +34,7 @@ Lua-скрипты ReaScript и JSFX для REAPER: редактирование
 
 [ZHEST (Battery)](https://github.com/patch-34/zhest) — восьмибитный синтезатор JSFX в консервной банке. В комплекте три крышки и батарейка на три минуты. [Поиграть в браузере](https://zhest.patch-34.chatgpt.site/).
 
-[You can say everything](https://github.com/patch-34/you-can-say-everything/blob/main/README_RU.md) поддакивает в наушники во время записи. Используй обычную цепочку FX дорожки и **Record: input**. В комплекте есть необязательное действие для группировки JSFX в **Developers → Patch34**.
+[You can say everything](https://github.com/patch-34/you-can-say-everything/blob/main/README_RU.md) поддакивает в наушники во время записи. Используй обычную цепочку FX дорожки и **Record: input**. Плагин работает без скриптов. [Папку Developers → Patch34](https://github.com/patch-34/you-can-say-everything/blob/main/README_RU.md#установка) можно добавить по желанию.
 
 Инструкции по использованию и сведения о лицензии каждого инструмента приведены в его репозитории.
 
