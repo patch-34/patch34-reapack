@@ -34,6 +34,8 @@ The `Effects/` directory includes Raw Six, a six-voice JSFX signal generator. It
 
 [ZHEST (Battery)](https://github.com/patch-34/zhest) is an 8-bit JSFX synth in a tin can with three interchangeable lids and a battery that lasts three minutes. [Play it in your browser](https://zhest.patch-34.chatgpt.site/?lang=en).
 
+[You can say everything](https://github.com/patch-34/you-can-say-everything) plays occasional replies in your headphones while you record. Use regular track FX and **Record: input**. An optional action groups Patch34 JSFX under **Developers → Patch34**.
+
 For usage instructions and licensing terms, see each tool's repository.
 
 ## Publishing

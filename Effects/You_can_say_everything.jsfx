@@ -1,0 +1,24 @@
+@description You can say everything
+@version 1.2.0
+@author Aleksei Vorobev / Patch34
+@metapackage true
+@about
+  # You can say everything
+  The voice recorder that listens to you. A man behind a plant occasionally agrees while you record.
+  Put this JSFX last in the normal microphone track FX chain. Use headphones, Record: input and Monitor Input.
+  Input FX, post-FX output recording and loopback may print the replies. The effect follows project recording even if another track is armed.
+  The optional Patch34_Register_JSFX.lua action groups recognized JSFX under Developers > Patch34 after a restart.
+@changelog
+  First ReaPack release. One track FX, six responses, final artwork and optional developer registration.
+@link GitHub repository https://github.com/patch-34/you-can-say-everything
+@link Russian guide https://github.com/patch-34/you-can-say-everything/blob/main/README_RU.md
+@provides
+  [effect] Patch34/YouCanSayEverything/You_can_say_everything.jsfx https://raw.githubusercontent.com/patch-34/you-can-say-everything/8ad31a4fbb4118b577ca14b5010151ec472a5b56/Patch34/YouCanSayEverything/You_can_say_everything.jsfx
+  [effect] Patch34/YouCanSayEverything/hall.png https://raw.githubusercontent.com/patch-34/you-can-say-everything/8ad31a4fbb4118b577ca14b5010151ec472a5b56/Patch34/YouCanSayEverything/hall.png
+  [effect] Patch34/YouCanSayEverything/ycse_01.wav https://raw.githubusercontent.com/patch-34/you-can-say-everything/8ad31a4fbb4118b577ca14b5010151ec472a5b56/Patch34/YouCanSayEverything/ycse_01.wav
+  [effect] Patch34/YouCanSayEverything/ycse_02.wav https://raw.githubusercontent.com/patch-34/you-can-say-everything/8ad31a4fbb4118b577ca14b5010151ec472a5b56/Patch34/YouCanSayEverything/ycse_02.wav
+  [effect] Patch34/YouCanSayEverything/ycse_03.wav https://raw.githubusercontent.com/patch-34/you-can-say-everything/8ad31a4fbb4118b577ca14b5010151ec472a5b56/Patch34/YouCanSayEverything/ycse_03.wav
+  [effect] Patch34/YouCanSayEverything/ycse_04.wav https://raw.githubusercontent.com/patch-34/you-can-say-everything/8ad31a4fbb4118b577ca14b5010151ec472a5b56/Patch34/YouCanSayEverything/ycse_04.wav
+  [effect] Patch34/YouCanSayEverything/ycse_05.wav https://raw.githubusercontent.com/patch-34/you-can-say-everything/8ad31a4fbb4118b577ca14b5010151ec472a5b56/Patch34/YouCanSayEverything/ycse_05.wav
+  [effect] Patch34/YouCanSayEverything/ycse_06.wav https://raw.githubusercontent.com/patch-34/you-can-say-everything/8ad31a4fbb4118b577ca14b5010151ec472a5b56/Patch34/YouCanSayEverything/ycse_06.wav
+  [script main] Patch34_Register_JSFX.lua https://raw.githubusercontent.com/patch-34/you-can-say-everything/8ad31a4fbb4118b577ca14b5010151ec472a5b56/Extras/Patch34_Register_JSFX.lua
