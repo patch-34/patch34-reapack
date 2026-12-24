@@ -1,0 +1,300 @@
+{
+  "files": {
+    "https://github.com/patch-34/patch34-reapack/raw/1ea12305f9943616970cd30556a4f33535af0065/Scripts/Region_Time_Counter.lua": {
+      "git_blob_sha1": "3c9311dc504d96331d0b4acfb5c5912191b001b9",
+      "sha256": "7e069ab92f2106c21027775a9702d31034fb05d6fc85d45f3b1950f965041029",
+      "size": 58375
+    },
+    "https://github.com/patch-34/patch34-reapack/raw/269a84f25eb1c890997487ea59fb038d6ef20298/Scripts/Podcast_HTML_DOCX_Script_Viewer.lua": {
+      "git_blob_sha1": "ade59ea7abd1b01238da7869d825c54e28daf47e",
+      "sha256": "3e7897045f729873dae7e532f563f53aec2286b1cd476e84fce3818f6f83d7d7",
+      "size": 677460
+    },
+    "https://github.com/patch-34/patch34-reapack/raw/2fc58d6cafb6a9a3a3ce41c793303ff9dfa943b1/Effects/Patch34_Raw_Six.jsfx": {
+      "git_blob_sha1": "cf4dab5f4b9ab043690760fd9ce5d0d2f88ddd9a",
+      "sha256": "b598e56b81c901e243b4a12bf93fc96442bbb2fd095fb8c81eca4d39ef4571de",
+      "size": 9569
+    },
+    "https://github.com/patch-34/patch34-reapack/raw/2fc58d6cafb6a9a3a3ce41c793303ff9dfa943b1/Effects/Raw_Six_Track_Template.resource": {
+      "git_blob_sha1": "38a65b8133054ccdf449ce12d86e93b4e4777945",
+      "sha256": "99a9ddf5744c0cee6eed1815be339fb42b9b9bbb007e1da60a741eea14269ee6",
+      "size": 832
+    },
+    "https://github.com/patch-34/patch34-reapack/raw/2fc58d6cafb6a9a3a3ce41c793303ff9dfa943b1/Scripts/Delete_Nearest_Marker_To_Cursor.lua": {
+      "git_blob_sha1": "c81d768ef70f93b0907a2ad837718124876f89b4",
+      "sha256": "9f9c5083a2119016d5be31b396bfb2c02b62c5b26ad4a9aedfdf83ffeadfec7f",
+      "size": 1095
+    },
+    "https://github.com/patch-34/patch34-reapack/raw/2fc58d6cafb6a9a3a3ce41c793303ff9dfa943b1/Scripts/Duplicate_Selected_Items_To_Next_Measure.lua": {
+      "git_blob_sha1": "a27ca8ce531f676873ec99fd7fb70c716c0073c6",
+      "sha256": "c1090b34e0bc7a88e21f0ec7c73ed4815fcb138f4a3a3bc2a8131d19d0cba875",
+      "size": 2714
+    },
+    "https://github.com/patch-34/patch34-reapack/raw/2fc58d6cafb6a9a3a3ce41c793303ff9dfa943b1/Scripts/Find_and_Recolor_Glued_Items.lua": {
+      "git_blob_sha1": "d685083a4aa70145ad4febc593b91b1fd111f0cb",
+      "sha256": "4fbc579b401a6808f1291bba45e06e196a882f52da2e779ccec741a3dc1bdd6a",
+      "size": 13638
+    },
+    "https://github.com/patch-34/patch34-reapack/raw/2fc58d6cafb6a9a3a3ce41c793303ff9dfa943b1/Scripts/Focus_Blanket.lua": {
+      "git_blob_sha1": "77053f5764cfcf2514df378965a4833b2005143e",
+      "sha256": "4fa8c89fa29356c0252281a52df5118e4f901f998489c78e96f8fcf983ea9bc2",
+      "size": 5717
+    },
+    "https://github.com/patch-34/patch34-reapack/raw/2fc58d6cafb6a9a3a3ce41c793303ff9dfa943b1/Scripts/Play_2s_Before_Next_Marker_Or_Region.lua": {
+      "git_blob_sha1": "55877bb8615879a46922a12007f6c03801811b06",
+      "sha256": "794b6859ae3810717241007e6df37d6b629b334e00e53d48187958842ae827dd",
+      "size": 2131
+    },
+    "https://github.com/patch-34/patch34-reapack/raw/2fc58d6cafb6a9a3a3ce41c793303ff9dfa943b1/Scripts/REAPER_Timeline_Screensaver.lua": {
+      "git_blob_sha1": "efc704810542dbc24431c97538173084ae51e551",
+      "sha256": "2bdcde08460981d1f46d10da459687fc8f4771d3aba6e64b42846eca8e8ee099",
+      "size": 6966
+    },
+    "https://github.com/patch-34/patch34-reapack/raw/2fc58d6cafb6a9a3a3ce41c793303ff9dfa943b1/Scripts/Region_Time_Counter_Mini.lua": {
+      "git_blob_sha1": "1e841fb8186c80fa040d16485564042ccd871f93",
+      "sha256": "bb400d62e6ba19478a898e09b9a485d34adaa930ac8b11b8fea444ddacada27d",
+      "size": 3550
+    },
+    "https://github.com/patch-34/patch34-reapack/raw/3588955b99700851b36753fe1f77064c026f89e2/Scripts/ReaNotepad.lua": {
+      "git_blob_sha1": "bfef684d6d6de0f134ee13e58e926eeddb44cd0b",
+      "sha256": "ab756283092505edaef15aa0d9f0d37b57750b0034c41e08420abfe0d78a1259",
+      "size": 312489
+    },
+    "https://github.com/patch-34/patch34-reapack/raw/4b3bfb74ce6e64c0366101579850313bf29df3ac/Scripts/ReaNotepad.lua": {
+      "git_blob_sha1": "0f1a924ef69d51400ecc6e5bbc3d8344f0e943f9",
+      "sha256": "16e184ab8cafecae43d871b8b4697f10351b9e06fb0884a88381f17c8b293c11",
+      "size": 321922
+    },
+    "https://github.com/patch-34/patch34-reapack/raw/4d87a2131e6d9cecf436c48fce5c1ce518b3ad99/Scripts/ReaNotepad.lua": {
+      "git_blob_sha1": "66e40dec0ab03d5d21534d03b605ad689fc0be59",
+      "sha256": "38f76d098e21287d2c827df8f73c990c680ea875ec1d7abfaff0ea7fd0037490",
+      "size": 311215
+    },
+    "https://github.com/patch-34/patch34-reapack/raw/93914a6e64f3d1b3dc0c21500cd32e02b392f39e/Scripts/ReaNotepad.lua": {
+      "git_blob_sha1": "ff5e30e60d3f83ddddced0f6bae6c9e9c44ee521",
+      "sha256": "1c915e9936a39dc3647a068b9f8da89a4dcc4af0edfb572e895c3e859073d889",
+      "size": 321048
+    },
+    "https://github.com/patch-34/patch34-reapack/raw/973d3087bcc4932bbaf44f26d6bdf4a41cc9b522/Scripts/ReaNotepad.lua": {
+      "git_blob_sha1": "0439116c88951dd348fa66574fc18698b457b461",
+      "sha256": "d3d65a76aecacbf4de45f891539e2b8f9bdfea2b94d09dbc4a7f05b00c095840",
+      "size": 311447
+    },
+    "https://github.com/patch-34/patch34-reapack/raw/ef31aeb294df35c67079bc283530e46f586e9fc7/Scripts/ReaNotepad.lua": {
+      "git_blob_sha1": "a548990d5db41bcba101e4bdd1176fc753edeabe",
+      "sha256": "d36df43a32b42adba6bc716603587ba6246c7cb8c8695b11cf9b879de5c5beaf",
+      "size": 203020
+    },
+    "https://raw.githubusercontent.com/patch-34/bitreed-pocket-garden/a090f19f20cf17f37d61a053409628d93210d419/Bitreed/Demos/Pocket_Garden.rpp": {
+      "git_blob_sha1": "956fcfbf74b1fbb9594281b9dea5179a6851ad81",
+      "sha256": "f1c75172f991a5d8b666fd9963f327d1b8e5d2679149947fb3371d59b0aae0cb",
+      "size": 50793
+    },
+    "https://raw.githubusercontent.com/patch-34/bitreed-pocket-garden/a090f19f20cf17f37d61a053409628d93210d419/Bitreed/Extras/Register_Bitreed.lua": {
+      "git_blob_sha1": "b8fd755f1a60b7c41e7604fd7a0981e81a32a01f",
+      "sha256": "45ba6c130a1d78e0720962fba06183e6ee50e6e95331a66b27b580792ea615c5",
+      "size": 6576
+    },
+    "https://raw.githubusercontent.com/patch-34/bitreed-pocket-garden/a090f19f20cf17f37d61a053409628d93210d419/Bitreed/Install_Bitreed.lua": {
+      "git_blob_sha1": "348104225fc33b6740343eb88e44e20d96b06802",
+      "sha256": "578eb12cd862b21c24b7e257b3dff33338b564932142a896aeb4ec146dd06f20",
+      "size": 28449
+    },
+    "https://raw.githubusercontent.com/patch-34/bitreed-pocket-garden/a090f19f20cf17f37d61a053409628d93210d419/Bitreed/Instruments/Bitreed.jsfx": {
+      "git_blob_sha1": "c43c6a4336b0f8816d08f29fb21f453df88d6c78",
+      "sha256": "c120653089c2e00c3361908b04b26dc58e386991255d8a6e3a38b2a66a661aae",
+      "size": 41932
+    },
+    "https://raw.githubusercontent.com/patch-34/bitreed-pocket-garden/a090f19f20cf17f37d61a053409628d93210d419/Bitreed/Instruments/Bitreed.jsfx.rpl": {
+      "git_blob_sha1": "17aae498ffde7af0b6cfe0fd4442dc9a30cb9e79",
+      "sha256": "140894b89851a53a58cec68b82b0f3060da07bdeab83c5ad9caeee676ae64caa",
+      "size": 3674
+    },
+    "https://raw.githubusercontent.com/patch-34/bitreed-pocket-garden/a090f19f20cf17f37d61a053409628d93210d419/Bitreed/Instruments/Bitreed_Bass.jsfx": {
+      "git_blob_sha1": "13ba994f34bff32c6deba8bf628df78631bd5e89",
+      "sha256": "594f9c94babee19440ecc49028345c4fb5829bb1a55dc256d58bd1280eba8d4c",
+      "size": 48300
+    },
+    "https://raw.githubusercontent.com/patch-34/bitreed-pocket-garden/a090f19f20cf17f37d61a053409628d93210d419/Bitreed/Instruments/Bitreed_Bass.jsfx.rpl": {
+      "git_blob_sha1": "d5197eabf1654fe33680fc9d92b5440c2895cd84",
+      "sha256": "97b4cfbfad7d674ee69448c9f1d548462352a5efb074e20ad4e1543fd601d1ae",
+      "size": 2650
+    },
+    "https://raw.githubusercontent.com/patch-34/bitreed-pocket-garden/a090f19f20cf17f37d61a053409628d93210d419/Bitreed/Instruments/Bitreed_Drums.jsfx": {
+      "git_blob_sha1": "95a0bd4ab814c15615740cad2680a1fd4ea2e218",
+      "sha256": "b6e8f45a87d67abed53b330e75e0f37b19a20b24a8c6ae7fa1ea0ba064380c8f",
+      "size": 26095
+    },
+    "https://raw.githubusercontent.com/patch-34/bitreed-pocket-garden/a090f19f20cf17f37d61a053409628d93210d419/Bitreed/Instruments/Bitreed_Drums.jsfx.rpl": {
+      "git_blob_sha1": "630ce8f7c0c2c78075433dc5b687abaf139c3a9f",
+      "sha256": "911f883627537131cb3125e256c840229561e7bc26335f74681f62c5f4b956f1",
+      "size": 1227
+    },
+    "https://raw.githubusercontent.com/patch-34/bitreed-pocket-garden/a090f19f20cf17f37d61a053409628d93210d419/Bitreed/Instruments/Bitreed_Hits/Pad_35_08.wav": {
+      "git_blob_sha1": "96b33d4ef58035226fe52da6c5dcd92920e985c0",
+      "sha256": "f44c53ac888f135609abb857f3fc61e82c5314262c1b2a8f94e5fc6725feb1f0",
+      "size": 239084
+    },
+    "https://raw.githubusercontent.com/patch-34/bitreed-pocket-garden/a090f19f20cf17f37d61a053409628d93210d419/Bitreed/Instruments/Bitreed_Hits/Pad_36_00.wav": {
+      "git_blob_sha1": "dd124f7df046717f1358ad42daa23ff91a5440b5",
+      "sha256": "ac7339118f97f4ce2c96a3b08cfdfdc2ecb36c1382e3eac7c8f7914a5eb32bc3",
+      "size": 171404
+    },
+    "https://raw.githubusercontent.com/patch-34/bitreed-pocket-garden/a090f19f20cf17f37d61a053409628d93210d419/Bitreed/Instruments/Bitreed_Hits/Pad_36_01.wav": {
+      "git_blob_sha1": "43db2b98fbbc34976b11dab01d2d2e0742d66d70",
+      "sha256": "5c9804729f1de84e968c7488d143018f46ff7c215ea91bc3112e59a8c864e4cb",
+      "size": 184364
+    },
+    "https://raw.githubusercontent.com/patch-34/bitreed-pocket-garden/a090f19f20cf17f37d61a053409628d93210d419/Bitreed/Instruments/Bitreed_Hits/Pad_37_09.wav": {
+      "git_blob_sha1": "d8f311ea93486c83f380842125e509b5fa7768a3",
+      "sha256": "8e0aee601796534a3da5775116825a4c75310a0aa62eabc94d7c415c7b5537e5",
+      "size": 213164
+    },
+    "https://raw.githubusercontent.com/patch-34/bitreed-pocket-garden/a090f19f20cf17f37d61a053409628d93210d419/Bitreed/Instruments/Bitreed_Hits/Pad_38_02.wav": {
+      "git_blob_sha1": "cb5eb3d89b9ed37e55203d0cd68d47eef92dbc62",
+      "sha256": "6bcf9a6869d4f0297347e4de24c3926612f6f5f62feccccd405d74e5ff0db2b5",
+      "size": 236204
+    },
+    "https://raw.githubusercontent.com/patch-34/bitreed-pocket-garden/a090f19f20cf17f37d61a053409628d93210d419/Bitreed/Instruments/Bitreed_Hits/Pad_38_03.wav": {
+      "git_blob_sha1": "745cc370a780d4deceaefcf3f0adef64dfbf64a2",
+      "sha256": "dae43999e60ffebac1b6d1e6f189b9db1d0e28fdc3817605a8c1498e70d4df0b",
+      "size": 230444
+    },
+    "https://raw.githubusercontent.com/patch-34/bitreed-pocket-garden/a090f19f20cf17f37d61a053409628d93210d419/Bitreed/Instruments/Bitreed_Hits/Pad_42_04.wav": {
+      "git_blob_sha1": "818214b0bd6614d8dd3eb06b5cce8ddcf6179fe5",
+      "sha256": "86f1eff4a34c50cfa139202a8e030da477089dc032f21751257a76b00070a535",
+      "size": 197324
+    },
+    "https://raw.githubusercontent.com/patch-34/bitreed-pocket-garden/a090f19f20cf17f37d61a053409628d93210d419/Bitreed/Instruments/Bitreed_Hits/Pad_42_05.wav": {
+      "git_blob_sha1": "9c6fba3d063fcd78e0d764812d98bc507951cd2a",
+      "sha256": "4f11fa345dbf5b6c3a8e2f85f5a8d7e9362953aa5a13ed0fae3cf9dbd94e33e7",
+      "size": 187244
+    },
+    "https://raw.githubusercontent.com/patch-34/bitreed-pocket-garden/a090f19f20cf17f37d61a053409628d93210d419/Bitreed/Instruments/Bitreed_Hits/Pad_44_06.wav": {
+      "git_blob_sha1": "11e185f344379016d2719c7ab0434e862fdd134f",
+      "sha256": "375824551f941f803e828a058c56de82d69efa111fea777b598ce13614c489a1",
+      "size": 177164
+    },
+    "https://raw.githubusercontent.com/patch-34/bitreed-pocket-garden/a090f19f20cf17f37d61a053409628d93210d419/Bitreed/Instruments/Bitreed_Hits/Pad_44_07.wav": {
+      "git_blob_sha1": "6060f46f4ddf8efba9a352170eed496bf34af473",
+      "sha256": "e93cabad84827025f7a755c4f61fece299dd044fd5d45d3a333ceb3725dd4d28",
+      "size": 169964
+    },
+    "https://raw.githubusercontent.com/patch-34/bitreed-pocket-garden/a090f19f20cf17f37d61a053409628d93210d419/Bitreed/Instruments/Bitreed_Hits/Pad_46_10.wav": {
+      "git_blob_sha1": "296e8f898512430d9ff68a8382dfc841769a72b4",
+      "sha256": "a3df3a4e8c0f583dc7c44e3c0007296ca08a2b0f43ac3faaf88a312fb0212ba7",
+      "size": 339884
+    },
+    "https://raw.githubusercontent.com/patch-34/bitreed-pocket-garden/a090f19f20cf17f37d61a053409628d93210d419/Bitreed/Instruments/Bitreed_Keys.jsfx": {
+      "git_blob_sha1": "96766789c9b902ddb11437ef002ef157c99fec11",
+      "sha256": "ce54691a831b711b01dd99036f0c32d03c55d33a34d8a79161521e1a11c4acf5",
+      "size": 62020
+    },
+    "https://raw.githubusercontent.com/patch-34/bitreed-pocket-garden/a090f19f20cf17f37d61a053409628d93210d419/Bitreed/Instruments/Bitreed_Keys.jsfx.rpl": {
+      "git_blob_sha1": "58359e8f71c2bc85f8691c39d66a0118f8423836",
+      "sha256": "5d7ffbb76669ede0f38508255758a78d403addb917a5f7dd3e30925fdf26b14f",
+      "size": 5383
+    },
+    "https://raw.githubusercontent.com/patch-34/bitreed-pocket-garden/a090f19f20cf17f37d61a053409628d93210d419/ReaPack_Demos/Pocket_Garden.rpp": {
+      "git_blob_sha1": "b6b20e6cb22b3916dc9242d0f59e05c22169980a",
+      "sha256": "353ec709c6952fc392c6049eafb06219430650800b6ef54b5486023c1e9f5adc",
+      "size": 50923
+    },
+    "https://raw.githubusercontent.com/patch-34/bitreed-pocket-garden/a090f19f20cf17f37d61a053409628d93210d419/downloads/Bitreed_Quartet_Setup_1.5.0.zip": {
+      "git_blob_sha1": "dc02a1446d3de2bbc87eeeb32ceacacf74ce65bd",
+      "sha256": "d3b14e0f38b704a66503eb647f6632541000b5052da890accc5aa4031fdd44e0",
+      "size": 1944891
+    },
+    "https://raw.githubusercontent.com/patch-34/you-can-say-everything/8ad31a4fbb4118b577ca14b5010151ec472a5b56/Extras/Patch34_Register_JSFX.lua": {
+      "git_blob_sha1": "8b3630e02ea40061b290e92b65c74f59b6a1c933",
+      "sha256": "a489d3f4f7676414be8ab24450ac7c799dfaffadac78839858ec1477f01ece30",
+      "size": 4192
+    },
+    "https://raw.githubusercontent.com/patch-34/you-can-say-everything/8ad31a4fbb4118b577ca14b5010151ec472a5b56/Patch34/YouCanSayEverything/You_can_say_everything.jsfx": {
+      "git_blob_sha1": "6105698fe7628fde53fdf4ba897e429ebe3c6dfe",
+      "sha256": "a2817086aeaa0165a6effab8a9fce9b41e1935760c4cf2a4ec619bb93413d20a",
+      "size": 5772
+    },
+    "https://raw.githubusercontent.com/patch-34/you-can-say-everything/8ad31a4fbb4118b577ca14b5010151ec472a5b56/Patch34/YouCanSayEverything/hall.png": {
+      "git_blob_sha1": "d4a0ca4fb62241b9864585e0b05425c9a919c823",
+      "sha256": "0b34775b8ab23db7afe2ed1f810f107e99532b8b6d4505305b3f2881a89594bb",
+      "size": 779401
+    },
+    "https://raw.githubusercontent.com/patch-34/you-can-say-everything/8ad31a4fbb4118b577ca14b5010151ec472a5b56/Patch34/YouCanSayEverything/ycse_01.wav": {
+      "git_blob_sha1": "547babb5bb8b477643ad6779e015bb3d00bca304",
+      "sha256": "dc2ca1a5c6ec36771372e4aace2a612a42557452b66530a42d8915ec738476c1",
+      "size": 78190
+    },
+    "https://raw.githubusercontent.com/patch-34/you-can-say-everything/8ad31a4fbb4118b577ca14b5010151ec472a5b56/Patch34/YouCanSayEverything/ycse_02.wav": {
+      "git_blob_sha1": "ab909dfe2daef1f087138c79a26f8dff2448853a",
+      "sha256": "67deb55c223863e8fbe78d64d460735871bcda705f8c4e2c507d500afa1c5ef8",
+      "size": 73920
+    },
+    "https://raw.githubusercontent.com/patch-34/you-can-say-everything/8ad31a4fbb4118b577ca14b5010151ec472a5b56/Patch34/YouCanSayEverything/ycse_03.wav": {
+      "git_blob_sha1": "8021bd2d5af65d2d8b8ba6f8ac397d6b34187be4",
+      "sha256": "1aa1f90f9d2d2282bb880e97f5bcf7325ffab26a830858d00fee736d55206dc7",
+      "size": 71616
+    },
+    "https://raw.githubusercontent.com/patch-34/you-can-say-everything/8ad31a4fbb4118b577ca14b5010151ec472a5b56/Patch34/YouCanSayEverything/ycse_04.wav": {
+      "git_blob_sha1": "6c17537fa9657cd9da3c9545a63c1c0776f9285f",
+      "sha256": "eedbe79501d9bcc41ffd918c48d86b3cbfd98aab7e11bd6c7c3e5cfbbb0faf93",
+      "size": 71544
+    },
+    "https://raw.githubusercontent.com/patch-34/you-can-say-everything/8ad31a4fbb4118b577ca14b5010151ec472a5b56/Patch34/YouCanSayEverything/ycse_05.wav": {
+      "git_blob_sha1": "66d6f53d43875a6a2dac3c2c9000e6033cf550c9",
+      "sha256": "8d9b9f9a1e92753d2f88c197b362477bfe7e3093303bb34943ccc92f775e5fc6",
+      "size": 81390
+    },
+    "https://raw.githubusercontent.com/patch-34/you-can-say-everything/8ad31a4fbb4118b577ca14b5010151ec472a5b56/Patch34/YouCanSayEverything/ycse_06.wav": {
+      "git_blob_sha1": "0b6efc71e80c5700f907bac7a06e0d054c625ddc",
+      "sha256": "b63dd616c5fd9218d32c2d5b4a31e2852a08885fe2c5209734a4280040bb142d",
+      "size": 68950
+    },
+    "https://raw.githubusercontent.com/patch-34/zhest/3d17be810dbcf948b576821670ca66942d58f577/Manual_Demos/Low_Battery.RPP": {
+      "git_blob_sha1": "8f6a90423741e3de2f925c815d7a498e91793cc2",
+      "sha256": "3269ff8cb6cb44fbb9445d6f40757b87e097cab6e907965c632344b1b63254f2",
+      "size": 7700
+    },
+    "https://raw.githubusercontent.com/patch-34/zhest/3d17be810dbcf948b576821670ca66942d58f577/Manual_Demos/Sprat.RPP": {
+      "git_blob_sha1": "1637cc28cbd8066a01b2cb735e5c63187a623bf5",
+      "sha256": "568c95e396fe6f097a70648d0ba849f6b8bb5bf62df1f69eec8b5847958956bb",
+      "size": 9771
+    },
+    "https://raw.githubusercontent.com/patch-34/zhest/3d17be810dbcf948b576821670ca66942d58f577/ReaPack_Demos/Low_Battery.RPP": {
+      "git_blob_sha1": "245b4b79af91741872b8b63f871cd0ced236535e",
+      "sha256": "fc966be77646edcb57256e2e7cf81f4c602975cd47295446aa1ef4f09a94c700",
+      "size": 7724
+    },
+    "https://raw.githubusercontent.com/patch-34/zhest/3d17be810dbcf948b576821670ca66942d58f577/ReaPack_Demos/Sprat.RPP": {
+      "git_blob_sha1": "56b942ffa5f59c01b02c5f490328f42352caaf20",
+      "sha256": "367c6a4b1d2e36fad089759697d3675e7e534cd394eb9ff6737c4a16888361b5",
+      "size": 9891
+    },
+    "https://raw.githubusercontent.com/patch-34/zhest/3d17be810dbcf948b576821670ca66942d58f577/ZHEST/ZHEST.jsfx": {
+      "git_blob_sha1": "320ee5bd4017fa251d10e4a57ce1420048ad0aac",
+      "sha256": "414e81b1b923ed1773ce30250bcb3a1b85320f4c5e016e5d2719c137fd23f422",
+      "size": 19874
+    },
+    "https://raw.githubusercontent.com/patch-34/zhest/3d17be810dbcf948b576821670ca66942d58f577/ZHEST/board.png": {
+      "git_blob_sha1": "4a6917735d783a3a8c2c3a6db327b75a8e542aba",
+      "sha256": "83d00ab48eea3db53601b3c2beaf5e138521b7ed8431b2f5a27d1a6ec87793f0",
+      "size": 3129831
+    },
+    "https://raw.githubusercontent.com/patch-34/zhest/3d17be810dbcf948b576821670ca66942d58f577/ZHEST/deck.png": {
+      "git_blob_sha1": "91666175ab1ffa83fafdb032c83bdeb993de24c7",
+      "sha256": "b4c98677a0c4b480202cb056e78d5232dae47e0844e837185aac24c7e42a4df8",
+      "size": 2603652
+    },
+    "https://raw.githubusercontent.com/patch-34/zhest/3d17be810dbcf948b576821670ca66942d58f577/ZHEST/radio.png": {
+      "git_blob_sha1": "ff0d3be021574adb25e812ef96f7ef0a15de8dff",
+      "sha256": "2f9fac7c489c3235490bbdeec536fd593adb54b08a6b5bb3ae080f34ab48b43f",
+      "size": 3053510
+    },
+    "https://raw.githubusercontent.com/patch-34/zhest/3d17be810dbcf948b576821670ca66942d58f577/downloads/ZHEST_1.2.4.zip": {
+      "git_blob_sha1": "2d943b34a44a08690c378b857835af5abdce5eb0",
+      "sha256": "8758f8fd7ef663e9c38a59dc54af55f6c98856dfb75aa8bbeb39b314d915b8f5",
+      "size": 8645897
+    }
+  },
+  "schema": 1
+}
