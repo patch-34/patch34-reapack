@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<index version="1" name="Patch34 Scripts" commit="9db19d79c86fb09486c1a9c7a319d5bcd7e1b6a6">
+<index version="1" name="Patch34 Scripts" commit="a80c2b7174a3d206195cff7235782a2796d21c07">
   <category name="Effects">
     <reapack name="Bitreed_Quartet.jsfx" type="effect" desc="Bitreed Quartet — Pocket Garden">
       <metadata>
@@ -60,7 +60,7 @@
 \widowctrl\hyphauto
 
 {\pard \ql \f0 \sa180 \li0 \fi0 \outlinelevel0 \b \fs36 You can say everything\par}
-{\pard \ql \f0 \sa180 \li0 \fi0 The voice recorder that listens to you. A man behind a plant occasionally agrees while you record. Put this JSFX last in the normal microphone track FX chain. Use headphones, Record: input and Monitor Input. Input FX, post-FX output recording and loopback may print the replies. The effect follows project recording even if another track is armed. The optional Patch34_Register_JSFX.lua action groups recognized JSFX under Developers > Patch34 after a restart.\par}
+{\pard \ql \f0 \sa180 \li0 \fi0 The voice recorder that listens to you. A man behind a plant occasionally agrees while you record. Put this JSFX last in the normal microphone track FX chain. Use headphones, Record: input and Monitor Input. Input FX, post-FX output recording and loopback may print the replies. The effect follows project recording even if another track is armed. The plug-in works without scripts. Search for Patch34 in the FX browser. Optionally, run Patch34_Register_JSFX.lua and restart REAPER if you want a Developers > Patch34 folder.\par}
 }
 ]]></description>
         <link rel="website" href="https://github.com/patch-34/you-can-say-everything/blob/main/README_RU.md">Russian guide</link>
