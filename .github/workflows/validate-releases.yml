@@ -1,0 +1,63 @@
+name: Validate Patch34 releases
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - index.xml
+      - validate_release.py
+      - test_validate_release.py
+      - patch34-validator.json
+      - patch34-checksums.json
+      - .github/workflows/validate-releases.yml
+  pull_request:
+    paths:
+      - index.xml
+      - validate_release.py
+      - test_validate_release.py
+      - patch34-validator.json
+      - patch34-checksums.json
+      - .github/workflows/validate-releases.yml
+  workflow_run:
+    workflows: ["Publish ReaPack index"]
+    types: [completed]
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          # The publisher pushes index.xml with GITHUB_TOKEN; that push does
+          # not trigger a separate push workflow. Check the resulting main.
+          ref: ${{ github.event_name == 'workflow_run' && 'main' || github.sha }}
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Run offline regression tests
+        run: python -m unittest -v test_validate_release.py
+      - name: Audit live release URLs and locked payloads
+        run: >-
+          python -u validate_release.py
+          --index index.xml
+          --config patch34-validator.json
+          --lock patch34-checksums.json
+          --require-lock
+          --fail-on-warning
+          --report release-audit.json
+      - name: Upload validation report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: patch34-release-audit
+          path: release-audit.json
+          if-no-files-found: ignore
+          retention-days: 30
