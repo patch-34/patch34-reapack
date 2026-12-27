@@ -1,18 +1,22 @@
 -- @description patch34 Pre/Post - Waveform and loudness comparison
 -- @version 0.7.2
 -- @author patch34
--- @link https://github.com/patch-34/pre-post
+-- @link Website https://github.com/patch-34/pre-post
+-- @screenshot Pre/Post docked in REAPER https://raw.githubusercontent.com/patch-34/pre-post/8c0aefc19bdb79ecd088efb455b0fea83ff1e1aa/docs/pre-post.png
 -- @changelog First release as patch34 Pre/Post. Retains Loop Scope 0.7 settings.
--- @about REAPER 7. Select a track, then the entire chain or one serial FX.
---   Follow selection tracks the REAPER selection without changing it.
---   A manual choice or Clear turns follow off. Freeze pauses follow.
---   Tracks toggles the sidebar. Dock toggles the native REAPER docker.
---   Stereo shows separate L and R peaks. The master starts in stereo.
---   Stereo 1/2. The optional Master view shows the whole mix after master FX.
---   Space plays/stops. Wheel zooms, drag pans. Match view affects graphics only.
---   Compare passes uses the output of the selected FX or chain at normal play speed.
---   Click empty space in the track list or Clear selection to remove the taps.
---   Normal saves include installed JSFX while monitoring. No save hook or shortcut.
+-- @about
+--   Compare waveforms, sample peaks and LUFS in one dockable REAPER 7 window.
+--
+--   Run patch34 Pre/Post from the Main action list. Choose a track or enable
+--   Follow selection. Select the full FX chain or a single serial effect.
+--   In Overlay, violet shows the input and green shows the output.
+--
+--   Compare passes captures the first complete loop as a reference.
+--   Enable repeat, use normal playback speed and set a 0.05 to 30 second loop.
+--
+--   Pre/Post installs its pass-through JSFX automatically. Close the window
+--   or use Clear selection before saving to keep temporary meters out of the project.
+
 -- Keep the embedded JSFX title out of the ReaPack metadata header.
 local source="desc"..[==[:patch34 Pre/Post Tap (P34)
 // Private analysis insert for the Lua window. Both audio pins pass untouched.
