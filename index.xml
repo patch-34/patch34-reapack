@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<index version="1" name="Patch34 Scripts" commit="a80c2b7174a3d206195cff7235782a2796d21c07">
+<index version="1" name="Patch34 Scripts" commit="7ead237a511b479e03f607f13ffd87387901560c">
   <category name="Effects">
     <reapack name="Bitreed_Quartet.jsfx" type="effect" desc="Bitreed Quartet — Pocket Garden">
       <metadata>
@@ -159,6 +159,22 @@
       </metadata>
       <version name="1.0.0" author="Aleksei Vorobev / Patch34" time="2026-11-03T15:19:35Z">
         <source main="main">https://github.com/patch-34/patch34-reapack/raw/2fc58d6cafb6a9a3a3ce41c793303ff9dfa943b1/Scripts/Focus_Blanket.lua</source>
+      </version>
+    </reapack>
+    <reapack name="patch34_Pre-Post.lua" type="script" desc="patch34 Pre/Post Tap (P34)">
+      <metadata>
+        <description><![CDATA[{\rtf1\ansi\deff0{\fonttbl{\f0 \fswiss Helvetica;}{\f1 \fmodern Courier;}}
+{\colortbl;\red255\green0\blue0;\red0\green0\blue255;}
+\widowctrl\hyphauto
+
+{\pard \ql \f0 \sa180 \li0 \fi0 REAPER 7. Select a track, then the entire chain or one serial FX. Follow selection tracks the REAPER selection without changing it. A manual choice or Clear turns follow off. Freeze pauses follow. Tracks toggles the sidebar. Dock toggles the native REAPER docker. Stereo shows separate L and R peaks. The master starts in stereo. Stereo 1/2. The optional Master view shows the whole mix after master FX. Space plays/stops. Wheel zooms, drag pans. Match view affects graphics only. Compare passes uses the output of the selected FX or chain at normal play speed. Click empty space in the track list or Clear selection to remove the taps. Normal saves include installed JSFX while monitoring. No save hook or shortcut.\par}
+}
+]]></description>
+        <link rel="website">https://github.com/patch-34/pre-post</link>
+      </metadata>
+      <version name="0.7.2" author="patch34" time="2026-12-27T23:24:15Z">
+        <changelog><![CDATA[First release as patch34 Pre/Post. Retains Loop Scope 0.7 settings.]]></changelog>
+        <source main="main">https://github.com/patch-34/patch34-reapack/raw/7ead237a511b479e03f607f13ffd87387901560c/Scripts/patch34_Pre-Post.lua</source>
       </version>
     </reapack>
     <reapack name="Play_2s_Before_Next_Marker_Or_Region.lua" type="script" desc="Play 2s Before Next Marker or Region">
