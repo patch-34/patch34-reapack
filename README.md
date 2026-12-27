@@ -28,6 +28,8 @@ Each tool is developed as an independent utility, with a focus on clear function
 
 The `Scripts/` directory includes Delete Nearest Marker to Cursor, Duplicate Selected Items to Next Measure, Play 2s Before Next Marker or Region, Find and Recolor Glued Items, Focus Blanket, REAPER Timeline Screensaver, Region Time Counter Mini, Region Time Counter, ReaNotepad, and Podcast HTML/DOCX Script Viewer.
 
+[patch34 Pre/Post](https://github.com/patch-34/pre-post) compares waveforms and loudness before and after one effect or the full track FX chain. It also compares successive loop passes. Install the script and run it from the Main action list.
+
 The `Effects/` directory includes Raw Six, a six-voice JSFX signal generator. Its package also installs the associated track template.
 
 [Bitreed Quartet — Pocket Garden](https://github.com/patch-34/bitreed-pocket-garden) includes four JSFX instruments (Synth, Bass, Keys, Drums), factory presets, drum samples, and a registration action.

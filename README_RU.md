@@ -28,6 +28,8 @@ Lua-скрипты ReaScript и JSFX для REAPER: редактирование
 
 В каталоге `Scripts/` размещены Delete Nearest Marker to Cursor, Duplicate Selected Items to Next Measure, Play 2s Before Next Marker or Region, Find and Recolor Glued Items, Focus Blanket, REAPER Timeline Screensaver, Region Time Counter Mini, Region Time Counter, ReaNotepad и Podcast HTML/DOCX Script Viewer.
 
+[patch34 Pre/Post](https://github.com/patch-34/pre-post/blob/main/README.ru.md) показывает форму волны и громкость до и после одного эффекта или всей цепочки FX. Можно сравнить два прохода зацикленного фрагмента. После установки запусти скрипт из списка действий Main.
+
 Каталог `Effects/` содержит Raw Six — шестиголосный генератор JSFX. В состав пакета входит шаблон трека, устанавливаемый вместе с эффектом.
 
 [Bitreed Quartet — Pocket Garden](https://github.com/patch-34/bitreed-pocket-garden) — четыре инструмента JSFX (Synth, Bass, Keys, Drums), заводские пресеты, сэмплы ударных и скрипт регистрации.

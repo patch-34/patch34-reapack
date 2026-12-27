@@ -70,6 +70,11 @@
       "sha256": "38f76d098e21287d2c827df8f73c990c680ea875ec1d7abfaff0ea7fd0037490",
       "size": 311215
     },
+    "https://github.com/patch-34/patch34-reapack/raw/7ead237a511b479e03f607f13ffd87387901560c/Scripts/patch34_Pre-Post.lua": {
+      "git_blob_sha1": "cdb42a0099315b8b90740dbef51b5b522773209f",
+      "sha256": "f072bb21ebda9ece4842cef3571d038be353640dd542d0e34af20828472ef211",
+      "size": 64056
+    },
     "https://github.com/patch-34/patch34-reapack/raw/93914a6e64f3d1b3dc0c21500cd32e02b392f39e/Scripts/ReaNotepad.lua": {
       "git_blob_sha1": "ff5e30e60d3f83ddddced0f6bae6c9e9c44ee521",
       "sha256": "1c915e9936a39dc3647a068b9f8da89a4dcc4af0edfb572e895c3e859073d889",
