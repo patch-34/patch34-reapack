@@ -14,7 +14,7 @@
 --   Click empty space in the track list or Clear selection to remove the taps.
 --   Normal saves include installed JSFX while monitoring. No save hook or shortcut.
 -- Keep the embedded JSFX title out of the ReaPack metadata header.
-local source="desc:"..[==[patch34 Pre/Post Tap (P34)
+local source="desc"..[==[:patch34 Pre/Post Tap (P34)
 // Private analysis insert for the Lua window. Both audio pins pass untouched.
 slider1:0<0,2,1{Input,Output,Master}>-Side
 slider2:0<0,16777215,1>-Session
