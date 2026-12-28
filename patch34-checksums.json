@@ -70,6 +70,21 @@
       "sha256": "38f76d098e21287d2c827df8f73c990c680ea875ec1d7abfaff0ea7fd0037490",
       "size": 311215
     },
+    "https://github.com/patch-34/patch34-reapack/raw/778163325ec511ab4230c097da8d13abff2d029c/Scripts/Focus_Blanket_Fireflies.lua": {
+      "git_blob_sha1": "7cadbe101c8c5995b14ad280fb82a33f0787bd3f",
+      "sha256": "d3d25b36e6ea8e9097abd195f310aadf95e4c5128fb8ec4ef7ff50d5cb725370",
+      "size": 12676
+    },
+    "https://github.com/patch-34/patch34-reapack/raw/778163325ec511ab4230c097da8d13abff2d029c/Scripts/Focus_Blanket_Rain.lua": {
+      "git_blob_sha1": "1789e82ea93c2e857db5f87aa53f63b4d1db28a6",
+      "sha256": "c4d08d18967b263284ad89e5cbcc405cd8d423652d83acafb4fc441bbb3a62d5",
+      "size": 14083
+    },
+    "https://github.com/patch-34/patch34-reapack/raw/778163325ec511ab4230c097da8d13abff2d029c/Scripts/Focus_Blanket_Sea.lua": {
+      "git_blob_sha1": "01dba89b389bcf5a9b086b863343e1da7297e3c6",
+      "sha256": "157ccded5ccfd7ae28e4c87591f7e01aa403bfdd200ef23dfe7e610984e7eeff",
+      "size": 15284
+    },
     "https://github.com/patch-34/patch34-reapack/raw/7ead237a511b479e03f607f13ffd87387901560c/Scripts/patch34_Pre-Post.lua": {
       "git_blob_sha1": "cdb42a0099315b8b90740dbef51b5b522773209f",
       "sha256": "f072bb21ebda9ece4842cef3571d038be353640dd542d0e34af20828472ef211",

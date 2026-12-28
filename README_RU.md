@@ -26,7 +26,9 @@ Lua-скрипты ReaScript и JSFX для REAPER: редактирование
 
 ## Состав каталога
 
-В каталоге `Scripts/` размещены Delete Nearest Marker to Cursor, Duplicate Selected Items to Next Measure, Play 2s Before Next Marker or Region, Find and Recolor Glued Items, Focus Blanket, REAPER Timeline Screensaver, Region Time Counter Mini, Region Time Counter, ReaNotepad и Podcast HTML/DOCX Script Viewer.
+В каталоге `Scripts/` размещены Delete Nearest Marker to Cursor, Duplicate Selected Items to Next Measure, Play 2s Before Next Marker or Region, Find and Recolor Glued Items, REAPER Timeline Screensaver, Region Time Counter Mini, Region Time Counter, ReaNotepad и Podcast HTML/DOCX Script Viewer.
+
+[Focus Blanket](https://github.com/patch-34/focus-blanket/blob/main/README_RU.md) доступен в виде четырёх отдельных пакетов. **Focus Blanket** оставляет однотонный фон. Для анимации выбери **Focus Blanket - Rain**, **Focus Blanket - Sea** или **Focus Blanket - Fireflies**. Каждый вариант устанавливается отдельно.
 
 [patch34 Pre/Post](https://github.com/patch-34/pre-post/blob/main/README.ru.md) показывает форму волны и громкость до и после одного эффекта или всей цепочки FX. Можно сравнить два прохода зацикленного фрагмента. После установки запусти скрипт из списка действий Main.
 
