@@ -36,7 +36,7 @@ The `Effects/` directory includes Raw Six, a six-voice JSFX signal generator. It
 
 [Bitreed Quartet — Pocket Garden](https://github.com/patch-34/bitreed-pocket-garden) includes four JSFX instruments (Synth, Bass, Keys, Drums), factory presets, drum samples, and a registration action.
 
-[ZHEST (Battery)](https://github.com/patch-34/zhest) is an 8-bit JSFX synth in a tin can with three interchangeable lids and a battery that lasts three minutes. [Play it in your browser](https://zhest.patch-34.chatgpt.site/?lang=en).
+[ZHEST (Battery)](https://github.com/patch-34/zhest) is an 8-bit JSFX synth in a tin can with three interchangeable lids and a battery that lasts three minutes of playing time. Pauses are free. [Play it in your browser](https://zhest.patch-34.chatgpt.site/?lang=en).
 
 [You can say everything](https://github.com/patch-34/you-can-say-everything) plays occasional replies in your headphones while you record. Use regular track FX and **Record: input**. No script is required. [Grouping effects under Developers → Patch34](https://github.com/patch-34/you-can-say-everything#installation) is optional.
 

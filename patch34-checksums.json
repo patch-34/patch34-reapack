@@ -314,6 +314,51 @@
       "git_blob_sha1": "2d943b34a44a08690c378b857835af5abdce5eb0",
       "sha256": "8758f8fd7ef663e9c38a59dc54af55f6c98856dfb75aa8bbeb39b314d915b8f5",
       "size": 8645897
+    },
+    "https://raw.githubusercontent.com/patch-34/zhest/8b45f452ba99e0c52ec20336855fe27d82fbae76/Manual_Demos/Low_Battery.RPP": {
+      "git_blob_sha1": "8f6a90423741e3de2f925c815d7a498e91793cc2",
+      "sha256": "3269ff8cb6cb44fbb9445d6f40757b87e097cab6e907965c632344b1b63254f2",
+      "size": 7700
+    },
+    "https://raw.githubusercontent.com/patch-34/zhest/8b45f452ba99e0c52ec20336855fe27d82fbae76/Manual_Demos/Sprat.RPP": {
+      "git_blob_sha1": "1637cc28cbd8066a01b2cb735e5c63187a623bf5",
+      "sha256": "568c95e396fe6f097a70648d0ba849f6b8bb5bf62df1f69eec8b5847958956bb",
+      "size": 9771
+    },
+    "https://raw.githubusercontent.com/patch-34/zhest/8b45f452ba99e0c52ec20336855fe27d82fbae76/ReaPack_Demos/Low_Battery.RPP": {
+      "git_blob_sha1": "245b4b79af91741872b8b63f871cd0ced236535e",
+      "sha256": "fc966be77646edcb57256e2e7cf81f4c602975cd47295446aa1ef4f09a94c700",
+      "size": 7724
+    },
+    "https://raw.githubusercontent.com/patch-34/zhest/8b45f452ba99e0c52ec20336855fe27d82fbae76/ReaPack_Demos/Sprat.RPP": {
+      "git_blob_sha1": "56b942ffa5f59c01b02c5f490328f42352caaf20",
+      "sha256": "367c6a4b1d2e36fad089759697d3675e7e534cd394eb9ff6737c4a16888361b5",
+      "size": 9891
+    },
+    "https://raw.githubusercontent.com/patch-34/zhest/8b45f452ba99e0c52ec20336855fe27d82fbae76/ZHEST/ZHEST.jsfx": {
+      "git_blob_sha1": "61c9acb29dca9983cb3367022d3465930122b403",
+      "sha256": "41dde6470d1ddef162cc55f32bc57f9ee27c59e881dbddc36586f147541cbb0c",
+      "size": 19756
+    },
+    "https://raw.githubusercontent.com/patch-34/zhest/8b45f452ba99e0c52ec20336855fe27d82fbae76/ZHEST/board.png": {
+      "git_blob_sha1": "4a6917735d783a3a8c2c3a6db327b75a8e542aba",
+      "sha256": "83d00ab48eea3db53601b3c2beaf5e138521b7ed8431b2f5a27d1a6ec87793f0",
+      "size": 3129831
+    },
+    "https://raw.githubusercontent.com/patch-34/zhest/8b45f452ba99e0c52ec20336855fe27d82fbae76/ZHEST/deck.png": {
+      "git_blob_sha1": "91666175ab1ffa83fafdb032c83bdeb993de24c7",
+      "sha256": "b4c98677a0c4b480202cb056e78d5232dae47e0844e837185aac24c7e42a4df8",
+      "size": 2603652
+    },
+    "https://raw.githubusercontent.com/patch-34/zhest/8b45f452ba99e0c52ec20336855fe27d82fbae76/ZHEST/radio.png": {
+      "git_blob_sha1": "ff0d3be021574adb25e812ef96f7ef0a15de8dff",
+      "sha256": "2f9fac7c489c3235490bbdeec536fd593adb54b08a6b5bb3ae080f34ab48b43f",
+      "size": 3053510
+    },
+    "https://raw.githubusercontent.com/patch-34/zhest/8b45f452ba99e0c52ec20336855fe27d82fbae76/downloads/ZHEST_1.2.5.zip": {
+      "git_blob_sha1": "3f8509b379bb11df75c5924664e2c78689ecce63",
+      "sha256": "ed96423a488db20e8a8e9ba8e814c08323e01ab28e007284602fae0ec440203b",
+      "size": 8833244
     }
   },
   "schema": 1

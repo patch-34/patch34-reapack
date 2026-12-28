@@ -164,6 +164,21 @@
               "Sprat.RPP": "Manual_Demos/Sprat.RPP"
             }
           }
+        },
+        "1.2.5": {
+          "manual_zip": {
+            "path": "downloads/ZHEST_1.2.5.zip",
+            "source_members": {
+              "ZHEST/ZHEST.jsfx": "ZHEST/ZHEST.jsfx",
+              "ZHEST/board.png": "ZHEST/board.png",
+              "ZHEST/radio.png": "ZHEST/radio.png",
+              "ZHEST/deck.png": "ZHEST/deck.png"
+            },
+            "extra_members": {
+              "Low_Battery.RPP": "Manual_Demos/Low_Battery.RPP",
+              "Sprat.RPP": "Manual_Demos/Sprat.RPP"
+            }
+          }
         }
       }
     },
