@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<index version="1" name="Patch34 Scripts" commit="bae9ce0f5da97588420aaff000c7d0c7e6ea3cfd">
+<index version="1" name="Patch34 Scripts" commit="778163325ec511ab4230c097da8d13abff2d029c">
   <category name="Effects">
     <reapack name="Bitreed_Quartet.jsfx" type="effect" desc="Bitreed Quartet — Pocket Garden">
       <metadata>
@@ -159,6 +159,48 @@
       </metadata>
       <version name="1.0.0" author="Aleksei Vorobev / Patch34" time="2026-11-03T15:19:35Z">
         <source main="main">https://github.com/patch-34/patch34-reapack/raw/2fc58d6cafb6a9a3a3ce41c793303ff9dfa943b1/Scripts/Focus_Blanket.lua</source>
+      </version>
+    </reapack>
+    <reapack name="Focus_Blanket_Fireflies.lua" type="script" desc="Focus Blanket - Fireflies">
+      <metadata>
+        <description><![CDATA[{\rtf1\ansi\deff0{\fonttbl{\f0 \fswiss Helvetica;}{\f1 \fmodern Courier;}}
+{\colortbl;\red255\green0\blue0;\red0\green0\blue255;}
+\widowctrl\hyphauto
+
+{\pard \ql \f0 \sa180 \li0 \fi0 Standalone listening view for REAPER 7. Run again to close. Uses silent, temporary media items. Close before editing, saving or rendering. Temporarily shades the arrange background and cursors, restoring them on exit. No sound analysis, media files, extensions or companion scripts required.\par}
+}
+]]></description>
+      </metadata>
+      <version name="0.2.0" author="Aleksei Vorobev / patch34" time="2026-12-28T16:55:33Z">
+        <source main="main">https://github.com/patch-34/patch34-reapack/raw/778163325ec511ab4230c097da8d13abff2d029c/Scripts/Focus_Blanket_Fireflies.lua</source>
+      </version>
+    </reapack>
+    <reapack name="Focus_Blanket_Rain.lua" type="script" desc="Focus Blanket - Rain">
+      <metadata>
+        <description><![CDATA[{\rtf1\ansi\deff0{\fonttbl{\f0 \fswiss Helvetica;}{\f1 \fmodern Courier;}}
+{\colortbl;\red255\green0\blue0;\red0\green0\blue255;}
+\widowctrl\hyphauto
+
+{\pard \ql \f0 \sa180 \li0 \fi0 Standalone listening view for REAPER 7. Run again to close. Uses silent, temporary media items. Close before editing, saving or rendering. Temporarily shades the arrange background and cursors, restoring them on exit. No sound analysis, media files, extensions or companion scripts required.\par}
+}
+]]></description>
+      </metadata>
+      <version name="0.2.0" author="Aleksei Vorobev / patch34" time="2026-12-28T16:55:33Z">
+        <source main="main">https://github.com/patch-34/patch34-reapack/raw/778163325ec511ab4230c097da8d13abff2d029c/Scripts/Focus_Blanket_Rain.lua</source>
+      </version>
+    </reapack>
+    <reapack name="Focus_Blanket_Sea.lua" type="script" desc="Focus Blanket - Sea">
+      <metadata>
+        <description><![CDATA[{\rtf1\ansi\deff0{\fonttbl{\f0 \fswiss Helvetica;}{\f1 \fmodern Courier;}}
+{\colortbl;\red255\green0\blue0;\red0\green0\blue255;}
+\widowctrl\hyphauto
+
+{\pard \ql \f0 \sa180 \li0 \fi0 Standalone listening view for REAPER 7. Run again to close. Uses silent, temporary media items. Close before editing, saving or rendering. Temporarily shades the arrange background and cursors, restoring them on exit. No sound analysis, media files, extensions or companion scripts required.\par}
+}
+]]></description>
+      </metadata>
+      <version name="0.2.0" author="Aleksei Vorobev / patch34" time="2026-12-28T16:55:33Z">
+        <source main="main">https://github.com/patch-34/patch34-reapack/raw/778163325ec511ab4230c097da8d13abff2d029c/Scripts/Focus_Blanket_Sea.lua</source>
       </version>
     </reapack>
     <reapack name="patch34_Pre-Post.lua" type="script" desc="patch34 Pre/Post - Waveform and loudness comparison">
